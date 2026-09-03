@@ -70,4 +70,4 @@ The final safeguard is therefore not a perfect center. It is the preservation of
 
 ---
 
-← [Component Power Matrix](Component-Power-Matrix.md) · [Home](Home.md) · [Power Constitution](Power-Constitution.md) →
+← [Component Power Matrix](Component-Power-Matrix) · [Home](Home) · [Power Constitution](Power-Constitution) →

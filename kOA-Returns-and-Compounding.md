@@ -10,4 +10,4 @@ The same loop can create concentration. Recognition can generate visibility, vis
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

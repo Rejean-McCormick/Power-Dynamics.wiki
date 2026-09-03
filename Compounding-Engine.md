@@ -89,4 +89,4 @@ The test is whether accumulated assets become usable, maintainable, forkable, an
 
 ---
 
-← [Composition Engine](Composition-Engine.md) · [Home](Home.md) · [Component Power Matrix](Component-Power-Matrix.md) →
+← [Composition Engine](Composition-Engine) · [Home](Home) · [Component Power Matrix](Component-Power-Matrix) →

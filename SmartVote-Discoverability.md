@@ -10,4 +10,4 @@ The case separates baseline support, credibility signals, weighted advisory read
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

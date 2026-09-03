@@ -84,4 +84,4 @@ The issue is not that any one function is illegitimate. The issue is what the co
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

@@ -27,4 +27,4 @@ The constitutional question is whether actors can verify, substitute, reproduce,
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

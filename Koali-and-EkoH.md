@@ -16,4 +16,4 @@ Signals should be domain-bounded, evidence-linked, versioned, contestable, and p
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

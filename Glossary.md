@@ -410,4 +410,4 @@ Earlier drafts used several useful but broader expressions. They remain meaningf
 
 ---
 
-← [Capability Show Profile](Capability-Show-Profile.md) · [Home](Home.md)
+← [Capability Show Profile](Capability-Show-Profile) · [Home](Home)

@@ -25,4 +25,4 @@ The key capability is **branch mobility**: not only the formal right to fork, bu
 
 ---
 
-← [Power Constitution](Power-Constitution.md) · [Home](Home.md) · [kOA System Map](kOA-System-Map.md) →
+← [Power Constitution](Power-Constitution) · [Home](Home) · [kOA System Map](kOA-System-Map) →

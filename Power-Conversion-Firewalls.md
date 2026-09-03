@@ -16,4 +16,4 @@ Firewalls should be auditable and testable at implementation level, not only sta
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

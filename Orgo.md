@@ -10,4 +10,4 @@ Key audit questions: who creates/closes cases, who assigns roles, who controls e
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

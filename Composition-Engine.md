@@ -98,4 +98,4 @@ Every composition seam is therefore both a capability interface and a possible p
 
 ---
 
-← [Capability Spectrum](Capability-Spectrum.md) · [Home](Home.md) · [Compounding Engine](Compounding-Engine.md) →
+← [Capability Spectrum](Capability-Spectrum) · [Home](Home) · [Compounding Engine](Compounding-Engine) →

@@ -37,11 +37,11 @@ The source corpus contains real internal tensions. These should not be silently 
 
 Status is not truth ranking. A legacy proposal can still expose a useful mechanism, and a recent analytical document is not automatically a canonical technical specification.
 
-See [Corpus Map](Corpus-Map.md) for per-source classification.
+See [Corpus Map](Corpus-Map) for per-source classification.
 
 
 > **Canonical repo source:** `sources/README.md`, `sources/epistemic-rules.md`, `sources/source-status.md`
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

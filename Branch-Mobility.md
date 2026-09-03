@@ -12,4 +12,4 @@ Low branch mobility can create dogma without explicit censorship: alternatives f
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

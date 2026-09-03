@@ -56,4 +56,4 @@ The goal is to make the **Power Show falsifiable and inspectable**, not merely i
 
 ---
 
-← [kOA System Map](kOA-System-Map.md) · [Home](Home.md) · [Glossary](Glossary.md) →
+← [kOA System Map](kOA-System-Map) · [Home](Home) · [Glossary](Glossary) →

@@ -10,4 +10,4 @@ The case is retained as an evolutionary stress test, not silently harmonized wit
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

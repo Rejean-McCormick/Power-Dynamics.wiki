@@ -28,4 +28,4 @@ The ontology does not make relational power morally negative. Power may enable, 
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

@@ -174,16 +174,16 @@ The compressed doctrine is:
 
 ## Continue
 
-- [Capability Spectrum](Capability-Spectrum.md) — the full capability spectrum.
-- [Composition Engine](Composition-Engine.md) — how components multiply one another.
-- [Compounding Engine](Compounding-Engine.md) — how returns increase future capability.
-- [Component Power Matrix](Component-Power-Matrix.md) — capability and power by kOA component.
-- [Governance After Capability](Governance-After-Capability.md) — how successful capability becomes a constitutional problem.
+- [Capability Spectrum](Capability-Spectrum) — the full capability spectrum.
+- [Composition Engine](Composition-Engine) — how components multiply one another.
+- [Compounding Engine](Compounding-Engine) — how returns increase future capability.
+- [Component Power Matrix](Component-Power-Matrix) — capability and power by kOA component.
+- [Governance After Capability](Governance-After-Capability) — how successful capability becomes a constitutional problem.
 
-- [Why kOA Is Not Just Software](Why-kOA-Is-Not-Just-Software.md) — why the composition layer is more than a bundle of applications.
+- [Why kOA Is Not Just Software](Why-kOA-Is-Not-Just-Software) — why the composition layer is more than a bundle of applications.
 
 > **Canonical repo source:** `POWER-SHOW.md`
 
 ---
 
-← [Getting Started](Getting-Started.md) · [Home](Home.md) · [Capability Spectrum](Capability-Spectrum.md) →
+← [Getting Started](Getting-Started) · [Home](Home) · [Capability Spectrum](Capability-Spectrum) →

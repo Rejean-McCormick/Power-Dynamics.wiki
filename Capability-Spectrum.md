@@ -98,4 +98,4 @@ A capability is not automatically a relation of power.
 
 ---
 
-← [Power Show](Power-Show.md) · [Home](Home.md) · [Composition Engine](Composition-Engine.md) →
+← [Power Show](Power-Show) · [Home](Home) · [Composition Engine](Composition-Engine) →

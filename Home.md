@@ -10,12 +10,12 @@ kOA is designed to make people, groups, organizations, and federations dramatica
 
 The fastest path is:
 
-1. [The kOA Power Show](Power-Show.md)
-2. [Capability Spectrum](Capability-Spectrum.md)
-3. [Composition Engine](Composition-Engine.md)
-4. [Compounding Engine](Compounding-Engine.md)
-5. [Component Power Matrix](Component-Power-Matrix.md)
-6. [Governance After Capability](Governance-After-Capability.md)
+1. [The kOA Power Show](Power-Show)
+2. [Capability Spectrum](Capability-Spectrum)
+3. [Composition Engine](Composition-Engine)
+4. [Compounding Engine](Compounding-Engine)
+5. [Component Power Matrix](Component-Power-Matrix)
+6. [Governance After Capability](Governance-After-Capability)
 
 The central loop is:
 
@@ -86,15 +86,15 @@ The constitutional shorthand is:
 
 ## Choose a reading path
 
-**I want the power show.** Start with [Power Show](Power-Show.md), then [Capability Spectrum](Capability-Spectrum.md), [Composition Engine](Composition-Engine.md), and [Compounding Engine](Compounding-Engine.md).
+**I want the power show.** Start with [Power Show](Power-Show), then [Capability Spectrum](Capability-Spectrum), [Composition Engine](Composition-Engine), and [Compounding Engine](Compounding-Engine).
 
-**I want the theory.** Read [Core Ontology](Core-Ontology.md), [Three-Axis Model](Three-Axis-Model.md), [Power Ecology](Power-Ecology.md), [Power Relations](Power-Relations.md), and [Dynamics](Dynamics.md).
+**I want the theory.** Read [Core Ontology](Core-Ontology), [Three-Axis Model](Three-Axis-Model), [Power Ecology](Power-Ecology), [Power Relations](Power-Relations), and [Dynamics](Dynamics).
 
-**I want the governance model.** Read [Power Constitution](Power-Constitution.md), [Power Conversion Firewalls](Power-Conversion-Firewalls.md), [Counterpowers and Legibility](Counterpowers-and-Legibility.md), and [Non-Domination and Terminality](Non-Domination-and-Terminality.md).
+**I want the governance model.** Read [Power Constitution](Power-Constitution), [Power Conversion Firewalls](Power-Conversion-Firewalls), [Counterpowers and Legibility](Counterpowers-and-Legibility), and [Non-Domination and Terminality](Non-Domination-and-Terminality).
 
-**I want kOA component by component.** Start with [kOA System Map](kOA-System-Map.md) and [Component Power Matrix](Component-Power-Matrix.md).
+**I want kOA component by component.** Start with [kOA System Map](kOA-System-Map) and [Component Power Matrix](Component-Power-Matrix).
 
-**I want to audit a system.** Use [Capability Show Profile](Capability-Show-Profile.md), [Power Analysis Method](Power-Analysis-Method.md), [Power Balance Sheet](Power-Balance-Sheet.md), and [Constitutional Tests](Constitutional-Tests.md).
+**I want to audit a system.** Use [Capability Show Profile](Capability-Show-Profile), [Power Analysis Method](Power-Analysis-Method), [Power Balance Sheet](Power-Balance-Sheet), and [Constitutional Tests](Constitutional-Tests).
 
 ## Canonical vocabulary
 
@@ -102,10 +102,10 @@ The wiki uses the same distinction as the v5 repository:
 
 > **Resource / Asset → Potential → Capacity → Puissance → Power Relation → Effect → Return**
 
-`Puissance` is effective, mobilizable capacity. `Power` is relational: it appears when that puissance changes another actor's effective possibilities. See the [Glossary](Glossary.md).
+`Puissance` is effective, mobilizable capacity. `Power` is relational: it appears when that puissance changes another actor's effective possibilities. See the [Glossary](Glossary).
 
 > **Canonical repo sources:** `README.md`, `POWER-SHOW.md`, `PRINCIPLES.md`
 
 ---
 
-[Home](Home.md) · [Getting Started](Getting-Started.md) →
+[Home](Home) · [Getting Started](Getting-Started) →

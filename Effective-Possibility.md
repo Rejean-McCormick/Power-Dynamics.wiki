@@ -14,4 +14,4 @@ The objective is not perfect quantification. It is to make the relevant constrai
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

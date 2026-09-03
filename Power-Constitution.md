@@ -55,4 +55,4 @@ Useful centers are compatible with this model. The issue is not centrality itsel
 
 ---
 
-← [Governance After Capability](Governance-After-Capability.md) · [Home](Home.md) · [Branch Ecology](Branch-Ecology.md) →
+← [Governance After Capability](Governance-After-Capability) · [Home](Home) · [Branch Ecology](Branch-Ecology) →

@@ -42,10 +42,10 @@ Preventing, slowing, queuing, withholding approval, or increasing procedural cos
 
 Power relations are not automatically illegitimate. Assessment depends on mandate, scope, proportionality, transparency, alternatives, dependency, counterpower, and reversibility.
 
-See [Component Power Matrix](Component-Power-Matrix.md) for how these relations emerge around kOA components.
+See [Component Power Matrix](Component-Power-Matrix) for how these relations emerge around kOA components.
 
 > **Canonical repo source:** `relations/README.md`
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

@@ -20,4 +20,4 @@ A media organization can therefore be strong in distribution and agenda power wh
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

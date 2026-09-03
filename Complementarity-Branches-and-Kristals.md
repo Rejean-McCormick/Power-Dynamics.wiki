@@ -29,4 +29,4 @@ A later Kristal may synthesize, specialize, or challenge both. The objective is 
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

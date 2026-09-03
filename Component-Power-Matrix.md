@@ -29,4 +29,4 @@ This is the shortest summary of the repo's normative architecture.
 
 ---
 
-← [Compounding Engine](Compounding-Engine.md) · [Home](Home.md) · [Governance After Capability](Governance-After-Capability.md) →
+← [Compounding Engine](Compounding-Engine) · [Home](Home) · [Governance After Capability](Governance-After-Capability) →

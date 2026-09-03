@@ -64,4 +64,4 @@ The constitutional problem is therefore not whether kOA should be powerful. Its 
 
 ---
 
-← [Branch Ecology](Branch-Ecology.md) · [Home](Home.md) · [Capability Show Profile](Capability-Show-Profile.md) →
+← [Branch Ecology](Branch-Ecology) · [Home](Home) · [Capability Show Profile](Capability-Show-Profile) →

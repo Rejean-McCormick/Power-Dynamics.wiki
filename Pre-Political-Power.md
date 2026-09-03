@@ -46,4 +46,4 @@ The impressive capability of kOA is precisely that it links these stages. The go
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

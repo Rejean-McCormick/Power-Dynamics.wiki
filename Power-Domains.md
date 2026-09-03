@@ -48,4 +48,4 @@ Domain analysis prevents one-dimensional statements such as “X is more powerfu
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

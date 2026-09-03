@@ -14,4 +14,4 @@ Transparency is not sufficient by itself. A transparent system that cannot be co
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

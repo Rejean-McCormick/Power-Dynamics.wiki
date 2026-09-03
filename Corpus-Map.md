@@ -39,4 +39,4 @@ The repository uses stable source IDs. Source IDs identify provenance; they do n
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

@@ -27,4 +27,4 @@ Translation is therefore political. A system can claim global reach while imposi
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

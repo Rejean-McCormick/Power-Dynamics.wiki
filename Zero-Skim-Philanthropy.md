@@ -10,4 +10,4 @@ A cooperative rail can provide financial and compliance puissance while members 
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

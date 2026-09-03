@@ -40,10 +40,10 @@ The Power Show interprets the same loop as capability generation, composition, a
 
 ## Where should I start?
 
-Start with [Power Show](Power-Show.md). If you want the rigorous vocabulary immediately afterward, read [Core Ontology](Core-Ontology.md) and the [Glossary](Glossary.md).
+Start with [Power Show](Power-Show). If you want the rigorous vocabulary immediately afterward, read [Core Ontology](Core-Ontology) and the [Glossary](Glossary).
 
 > **Canonical repo sources:** `README.md`, `POWER-SHOW.md`, `GLOSSARY.md`, `PRINCIPLES.md`
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

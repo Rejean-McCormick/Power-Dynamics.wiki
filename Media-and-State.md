@@ -10,4 +10,4 @@ The correct comparison is domain-specific rather than a one-dimensional “most 
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

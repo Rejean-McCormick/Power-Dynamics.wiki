@@ -49,4 +49,4 @@ This is especially useful for compounding analysis. A large stock can remain pol
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

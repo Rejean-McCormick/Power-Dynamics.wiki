@@ -48,10 +48,10 @@ Operate independently, substitute dependencies, fork, gather support, preserve i
 
 These forms can compose. They become **power relations** only when their exercise materially changes another actor's access, options, standing, visibility, allocation, authority, dependency, interpretation, or ability to act.
 
-See [Capability Spectrum](Capability-Spectrum.md) for the kOA-facing presentation.
+See [Capability Spectrum](Capability-Spectrum) for the kOA-facing presentation.
 
 > **Canonical repo source:** `puissance/README.md`
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

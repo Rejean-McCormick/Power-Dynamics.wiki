@@ -12,7 +12,7 @@ Therefore `score ≠ person`, `score ≠ competence`, `credibility ≠ truth`, a
 
 ## Architecture is not deployment evidence
 
-A concept can be coherent before all implementation surfaces have been audited. The [Technical Evidence Map](Technical-Evidence-Map.md) identifies places where the theory should eventually be tied to concrete trust roots, registries, reader policies, RBAC, routing, escalation, signing keys, defaults, moderation rules, update mechanisms, and portability tests.
+A concept can be coherent before all implementation surfaces have been audited. The [Technical Evidence Map](Technical-Evidence-Map) identifies places where the theory should eventually be tied to concrete trust roots, registries, reader policies, RBAC, routing, escalation, signing keys, defaults, moderation rules, update mechanisms, and portability tests.
 
 ## Forkability can be formal but ineffective
 
@@ -38,4 +38,4 @@ The strongest next layer of evidence is technical: show precisely where power is
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

@@ -59,4 +59,4 @@ These are central forms of practical freedom and therefore belong inside the Pow
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

@@ -14,4 +14,4 @@ The purpose is to expose conversion pathways and terminal dependencies, not to p
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

@@ -10,4 +10,4 @@ The technical power audit should inspect signing keys, registries, update channe
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)

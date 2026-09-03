@@ -73,4 +73,4 @@ That is why portability, federation, explicit authority scope, provenance, branc
 
 ---
 
-[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)
