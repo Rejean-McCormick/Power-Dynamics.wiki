@@ -1,90 +1,111 @@
 # Power Dynamics
 
-**A systems theory of effective possibility, puissance, and relational power.**
+**The kOA Power Show — and the systems theory behind it.**
 
-Power Dynamics studies the full lifecycle through which resources become usable capacities, capacities become effective **puissance**, puissance enters **power relations**, and the effects of those relations return to the system as new resources, dependencies, institutions, alternatives, memories, and possibilities.
+kOA is designed to make people, groups, organizations, and federations dramatically more capable. This wiki begins by showing **what that means in practice**, then explains how the resulting puissance is generated, combined, compounded, converted into social power, governed, contested, and evolved.
 
-The wiki is the **navigation and explanation layer** for the Power Dynamics v4 repository. The repository remains the canonical analytical source.
+> **Power Dynamics is both a map of what kOA can make possible and a theory of what happens when those capabilities become socially consequential.**
 
-## The model in one view
+## Start with the show
+
+The fastest path is:
+
+1. [The kOA Power Show](Power-Show.md)
+2. [Capability Spectrum](Capability-Spectrum.md)
+3. [Composition Engine](Composition-Engine.md)
+4. [Compounding Engine](Compounding-Engine.md)
+5. [Component Power Matrix](Component-Power-Matrix.md)
+6. [Governance After Capability](Governance-After-Capability.md)
+
+The central loop is:
 
 ```text
-ONTOLOGY — what kind of thing is this?
-Resource / Asset → Potential → Capacity → Puissance → Power Relation → Effect → Return
-
-DYNAMICS — what is happening to it?
-Formation → Mobilization → Composition → Conversion → Return → Compounding
-→ Concentration / Capture → Counterpower → Diversification / Evolution → Decay / Transfer
-
-DOMAIN — where does it operate?
-Economic · Political · Epistemic · Semantic · Media · Reputation · Network · Technical
-· Infrastructural · Administrative · Narrative · Cognitive · Mnemonic · Allocation · etc.
+Generate capability
+        ↓
+Compose capability
+        ↓
+Mobilize capability
+        ↓
+Act
+        ↓
+Preserve returns
+        ↓
+Reinvest
+        ↓
+Compound
+        ↓
+Power relations emerge
+        ↓
+Govern / contest / substitute / exit
+        ↓
+Evolve
 ```
 
-The ontology prevents category errors. The dynamics explain transformation through time. Domains prevent meaningless one-dimensional comparisons such as “X is more powerful than Y.”
-
-## Constitutional orientation
-
-> **Strong distributed puissance. Weak and non-terminal sovereignty.**
->
-> **Composition without automatic conversion.**
->
-> **Plurality without fragmentation.**
->
-> **Stable interoperability. Evolving branches.**
->
-> **Improvement without final authority.**
-
-The central problem is not how to eliminate all power. It is how to expand effective collective capability while keeping consequential power **legible, scoped, contestable, substitutable, evolvable, and non-terminal**.
-
-## Start here
-
-1. [[Getting Started]]
-2. [[Glossary]] — canonical vocabulary and non-equivalences.
-3. [[Core Ontology]] — resource, potential, capacity, puissance, power, effect, return.
-4. [[Three Axis Model]] — ontology × dynamics × domains.
-5. [[Power Ecology]] — feedback, conversion, compounding, bottlenecks.
-6. [[Power Constitution]] — non-domination, authority, counterpowers, federation.
-7. [[kOA as a Power Ecology]] — primary systems case.
-8. [[Power Analysis Method]] — how to audit a real system.
-
-## Five reading paths
-
-### Theory
-[[Field Definition]] → [[Core Ontology]] → [[Three Axis Model]] → [[Power Ecology]] → [[Imperfection and Plurality]]
-
-### Governance and non-domination
-[[Constitutional Thesis]] → [[Power Constitution]] → [[Non Domination and Terminality]] → [[Counterpowers and Legibility]] → [[Revocability Exit and Portability]]
-
-### Evolution and plurality
-[[Branch Ecology]] → [[Branch Mobility]] → [[Complementarity and Anti Dogma]] → [[Lineage and Competing Kristals]] → [[Recombination and Replacement]]
-
-### kOA
-[[kOA as a Power Ecology]] → [[kOA System Map]] → [[Know Choose Act Remember]] → [[Kristal]] → [[Konnaxion]] → [[Koali and EkoH]] → [[SmartVote]] → [[Orgo]]
-
-### Audit a system
-[[Power Analysis Method]] → [[System Power Profile]] → [[Power Balance Sheet]] → [[Flow Conversion and Capture Audit]] → [[Dependency and Exit Audit]] → [[Constitutional Tests]]
-
-## Key distinction
-
-A resource is not automatically power. Money, code, reputation, knowledge, audience, infrastructure, identity, or an unpublished corpus can create **potential**. Organized potential can become **capacity**. Capacity becomes **puissance** when it is effectively mobilizable. **Power** appears relationally when that puissance changes another actor's effective possibilities through access, allocation, ranking, recognition, authority, dependence, coordination, definition, enforcement, or other mechanisms.
-
-## kOA
-
-kOA is treated as a primary case because its architecture deliberately spans the knowledge-to-action cycle:
+Compressed at the kOA level:
 
 > **Know → Choose → Act → Remember → Know better**
 
-The wiki asks of every subsystem:
+## The capability spectrum
 
-1. what resources does it organize?
-2. what potential and capacity does it create?
-3. what puissance becomes mobilizable?
-4. what power relations can arise?
-5. what returns and compounding loops result?
-6. what capture or dependency risks appear?
-7. what counterpowers and branch alternatives exist?
+kOA can create or amplify epistemic, semantic, cognitive, collective, network, credibility, discoverability, decision, operational, mnemonic, economic, technical, infrastructural, distribution, federation, exit, forking, and evolutionary puissance.
+
+The important claim is not that every component is individually extraordinary. It is that their capabilities can be **composed**:
+
+```text
+SemantiK / SenTient → meaning
+Kristal             → structured knowledge + provenance + memory
+Konnaxion           → circulation + discovery + association
+Koali / EkoH        → credibility context
+SmartVote           → comparison + advice + choice
+Orgo                → governed execution
+AI                  → cognitive amplification
+Capsules            → portability + replication + substitution
+
+                    ↓
+
+          collective capability loop
+```
+
+A hundred capable people are not automatically a capable collective. Shared knowledge, discoverability, coordination, decision, execution, memory, and interoperability can generate **collective puissance that no participant possessed alone**.
+
+## Why a power theory is needed
+
+Successful capability creates consequential gates. Discoverability can become ranking power. Credibility infrastructure can become standing power. Workflow can become administrative power. Memory can become precedent power. AI can acquire hidden interpretive influence. Infrastructure can create dependency.
+
+So the project has a second job:
+
+> **Make kOA highly capable without allowing useful coordination layers to become arbitrary or terminal sovereigns.**
+
+The constitutional shorthand is:
+
+> **Strong puissance. Weak sovereignty.**  
+> **Composition without automatic conversion.**  
+> **Verification + Contestation + Substitution + Exit.**  
+> **Plurality without fragmentation.**  
+> **Stable interoperability. Evolving branches.**
+
+## Choose a reading path
+
+**I want the power show.** Start with [Power Show](Power-Show.md), then [Capability Spectrum](Capability-Spectrum.md), [Composition Engine](Composition-Engine.md), and [Compounding Engine](Compounding-Engine.md).
+
+**I want the theory.** Read [Core Ontology](Core-Ontology.md), [Three-Axis Model](Three-Axis-Model.md), [Power Ecology](Power-Ecology.md), [Power Relations](Power-Relations.md), and [Dynamics](Dynamics.md).
+
+**I want the governance model.** Read [Power Constitution](Power-Constitution.md), [Power Conversion Firewalls](Power-Conversion-Firewalls.md), [Counterpowers and Legibility](Counterpowers-and-Legibility.md), and [Non-Domination and Terminality](Non-Domination-and-Terminality.md).
+
+**I want kOA component by component.** Start with [kOA System Map](kOA-System-Map.md) and [Component Power Matrix](Component-Power-Matrix.md).
+
+**I want to audit a system.** Use [Capability Show Profile](Capability-Show-Profile.md), [Power Analysis Method](Power-Analysis-Method.md), [Power Balance Sheet](Power-Balance-Sheet.md), and [Constitutional Tests](Constitutional-Tests.md).
+
+## Canonical vocabulary
+
+The wiki uses the same distinction as the v5 repository:
+
+> **Resource / Asset → Potential → Capacity → Puissance → Power Relation → Effect → Return**
+
+`Puissance` is effective, mobilizable capacity. `Power` is relational: it appears when that puissance changes another actor's effective possibilities. See the [Glossary](Glossary.md).
+
+> **Canonical repo sources:** `README.md`, `POWER-SHOW.md`, `PRINCIPLES.md`
 
 ---
 
-**Next:** [[Getting Started]] · [[Repository Map]] · [[Sources and Provenance]]
+[Home](Home.md) · [Getting Started](Getting-Started.md) →

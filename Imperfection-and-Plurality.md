@@ -1,8 +1,5 @@
 # Imperfection, Readings, and Plurality
 
-> **Wiki layer.** Canonical repository source: `framework/07-imperfection-and-plurality.md`  
-> Status: **CURRENT-CORE** · Claim type: **ANALYTICAL-RECONSTRUCTION** · Scope: **GENERAL**
-
 Power Dynamics assumes that consequential human and institutional judgments are imperfect.
 
 Competence, ethics, credibility, legitimacy, truth, branch quality, and social value cannot be captured perfectly by one score, authority, or implementation. This is not a reason to avoid evaluation. It is a reason to make evaluation **explicitly governed**.
@@ -13,8 +10,8 @@ This permits multiple branches or readings without requiring relativism. A branc
 
 The objective is not perfect governance but **governable imperfection**.
 
+> **Canonical repo source:** `framework/07-imperfection-and-plurality.md`
+
 ---
 
-**Navigation:** [[← Previous|Stock-Capacity-Flow-and-Return]] · [[Home]] · [[Next →|Constitutional-Thesis]]
-
-**Related:** [[Branch Ecology|Branch-Ecology]] · [[Complementarity and Anti Dogma|Complementarity-and-Anti-Dogma]] · [[SmartVote|SmartVote]] · [[Kristal|Kristal]]
+[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)

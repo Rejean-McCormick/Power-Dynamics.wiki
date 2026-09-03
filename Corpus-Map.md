@@ -1,7 +1,6 @@
 # Corpus Map
 
-> **Wiki layer.** Canonical repository source: `sources/corpus-map.md`  
-> Status: **CURRENT-CORE** · Claim type: **ANALYTICAL-RECONSTRUCTION** · Scope: **GENERAL**
+The corpus map gives stable S01–S28 identifiers to the unpublished and published materials that informed the repository, without implying that every source has equal maturity or doctrinal status.
 
 The repository uses stable source IDs. Source IDs identify provenance; they do not imply endorsement or current status.
 
@@ -36,6 +35,8 @@ The repository uses stable source IDs. Source IDs identify provenance; they do n
 | S27 | `A Technosocial Architecture for Knowledge-to-Action.docx(20260902-205258).md` | CURRENT-ANALYTICAL | Integrated knowledge-to-action architecture, open knowledge, validation, collaboration and governance. |
 | S28 | `FINAL Domain-Bounded Collective Intelligence_ Merit, Safety, and Scale(5).md` | CURRENT-EXPERIMENTAL | Domain-bounded expertise weighting, evidence, time decay, ethics multipliers, audit and human oversight. |
 
+> **Canonical repo source:** `sources/corpus-map.md`
+
 ---
 
-**Navigation:** [[← Previous|Sources-and-Provenance]] · [[Home]] · [[Next →|Epistemic-Rules]]
+[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)

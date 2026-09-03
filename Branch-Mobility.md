@@ -1,8 +1,5 @@
 # Branch Mobility in Practice
 
-> **Wiki layer.** Canonical repository source: `branch-ecology/branch-mobility.md`  
-> Status: **CURRENT-CORE** · Claim type: **ANALYTICAL-RECONSTRUCTION** · Scope: **GENERAL**
-
 Branch mobility is the practical path from alternative to viable competitor or complement.
 
 A high-mobility ecosystem lets a branch:
@@ -11,6 +8,8 @@ A high-mobility ecosystem lets a branch:
 
 Low branch mobility can create dogma without explicit censorship: alternatives formally exist but cannot accumulate enough recognition, compatibility, or infrastructure to matter.
 
+> **Canonical repo source:** `branch-ecology/branch-mobility.md`
+
 ---
 
-**Navigation:** [[← Previous|Branch-Ecology]] · [[Home]] · [[Next →|Complementarity-and-Anti-Dogma]]
+[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)

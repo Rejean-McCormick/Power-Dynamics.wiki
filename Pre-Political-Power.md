@@ -1,22 +1,49 @@
-# Pre-Political Power
+# The Pre-Political Chain
 
-> **Wiki layer.** Canonical repository source: `framework/05-pre-political-chain.md`  
-> Status: **CURRENT-CORE** · Claim type: **ANALYTICAL-RECONSTRUCTION** · Scope: **GENERAL**
-
-Formal decisions are only one stage in a longer chain:
+Power begins before formal voting or command.
 
 > **Meaning → Knowledge → Visibility → Credibility → Agenda → Deliberation → Decision → Execution → Memory**
 
-Each stage is a locus of puissance and potentially of relational power.
+kOA touches nearly every step.
 
-Definitions shape what can be perceived. Validation shapes credibility. Discovery shapes visibility. Ranking shapes attention. Agenda setting shapes what enters decision. Administrative routing shapes what becomes executable. Memory shapes what later actors inherit.
+## Meaning
 
-A system can preserve one-person-one-vote while still concentrating major influence upstream in search, ranking, classification, moderation, recommendation, defaults, identity, or workflow routing.
+Categories determine what can be described, compared, included, or excluded. Semantic infrastructure can create semantic puissance; control over definitions can create semantic power.
 
-Power Dynamics therefore studies the entire mediation chain rather than treating the ballot or final command as the only politically meaningful event.
+## Knowledge
+
+What becomes structured, provenance-bearing, canonical, disputed, or reusable affects later reasoning.
+
+## Visibility
+
+What is discoverable has a higher chance of being cited, funded, reused, adopted, or debated. Discoverability is therefore both capability and governance.
+
+## Credibility
+
+Signals about expertise or contribution can help groups navigate complexity. They can also affect opportunity and standing.
+
+## Agenda
+
+What is surfaced repeatedly becomes more likely to be treated as worthy of collective attention.
+
+## Deliberation and decision
+
+Decision tools can expand comparative capacity. Defaults, lenses, weighting, and presentation can also shape the decision environment.
+
+## Execution
+
+Routing, ownership, time, escalation, and closure determine whether a nominal decision becomes an effective outcome.
+
+## Memory
+
+What is preserved becomes precedent, evidence, training data, institutional learning, and the starting point for future decisions.
+
+## Why this belongs in the Power Show
+
+The impressive capability of kOA is precisely that it links these stages. The governance challenge is that a system spanning these stages could also accumulate pre-political leverage if the same node controls too many transitions.
+
+> **Canonical repo source:** `showcase/06-pre-political-chain.md`
 
 ---
 
-**Navigation:** [[← Previous|Power-Ecology]] · [[Home]] · [[Next →|Stock-Capacity-Flow-and-Return]]
-
-**Related:** [[Konnaxion|Konnaxion]] · [[Koali and EkoH|Koali-and-EkoH]] · [[SmartVote|SmartVote]] · [[Media and State|Media-and-State]]
+[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)

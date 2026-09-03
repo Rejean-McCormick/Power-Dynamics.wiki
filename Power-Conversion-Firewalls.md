@@ -1,8 +1,5 @@
 # Power-Conversion Firewalls
 
-> **Wiki layer.** Canonical repository source: `constitution/conversion-firewalls.md`  
-> Status: **CURRENT-CORE** · Claim type: **ANALYTICAL-RECONSTRUCTION** · Scope: **GENERAL**
-
 A conversion firewall permits useful composition while blocking automatic cross-domain authority.
 
 Canonical examples:
@@ -15,6 +12,8 @@ Canonical examples:
 
 Firewalls should be auditable and testable at implementation level, not only stated as principles.
 
+> **Canonical repo source:** `constitution/conversion-firewalls.md`
+
 ---
 
-**Navigation:** [[← Previous|Authority-Architecture]] · [[Home]] · [[Next →|Counterpowers-and-Legibility]]
+[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)

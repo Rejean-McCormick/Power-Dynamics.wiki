@@ -1,7 +1,6 @@
 # Technical Evidence Map
 
-> **Wiki layer.** Canonical repository source: `sources/technical-evidence-map.md`  
-> Status: **CURRENT-CORE** · Claim type: **ANALYTICAL-RECONSTRUCTION** · Scope: **GENERAL**
+This page distinguishes conceptual power analysis from the technical artifacts needed to verify where power is actually encoded: policies, defaults, roles, registries, keys, routing, schemas, and deployment controls.
 
 The 28-file corpus is strong on philosophy, architecture summaries, institutional proposals, and analytical reconstructions. A rigorous next-stage audit should add direct technical specifications for the exact loci where **capacity becomes puissance and puissance becomes relational power**.
 
@@ -32,6 +31,8 @@ A normative statement such as “EkoH is non-sovereign” is not sufficient tech
 
 Also inspect release permissions, publication gates, queueing, rate limits, ranking, recommendation, translation, summarization, distribution dependencies, analytics feedback, alternative channels, moderation controls, update keys, and bottlenecks.
 
+> **Canonical repo source:** `sources/technical-evidence-map.md`
+
 ---
 
-**Navigation:** [[← Previous|Source-Status]] · [[Home]]
+[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)

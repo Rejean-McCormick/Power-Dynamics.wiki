@@ -1,8 +1,5 @@
 # Power Analysis Method
 
-> **Wiki layer.** Canonical repository source: `assessment/analysis-method.md`  
-> Status: **CURRENT-CORE** · Claim type: **ANALYTICAL-RECONSTRUCTION** · Scope: **GENERAL**
-
 Use this sequence for any actor, institution, subsystem, or branch.
 
 1. **Problem / baseline** — what incapacity, dependency, or coordination problem exists?
@@ -20,8 +17,8 @@ Use this sequence for any actor, institution, subsystem, or branch.
 13. **Temporal analysis** — compounding, decay, succession, lock-in.
 14. **Constitutional requirements** — what should be scoped, separated, portable, or reversible?
 
+> **Canonical repo source:** `assessment/analysis-method.md`
+
 ---
 
-**Navigation:** [[Home]] · [[Next →|System-Power-Profile]]
-
-**Related:** [[System Power Profile|System-Power-Profile]] · [[Power Balance Sheet|Power-Balance-Sheet]] · [[Flow Conversion and Capture Audit|Flow-Conversion-and-Capture-Audit]]
+[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)

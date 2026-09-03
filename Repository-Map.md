@@ -1,28 +1,36 @@
 # Repository Map
 
-The wiki explains and connects concepts; the Power Dynamics v4 repository stores the canonical analytical documents, schemas, source maps, and assessment templates.
+The wiki is the **guided reading layer**. The main repository is the **canonical analytical layer**.
 
-## Main repository layers
+```text
+Power-Dynamics-v5/
+├── POWER-SHOW.md       # front door: what kOA can make possible
+├── showcase/           # capability spectrum, composition, compounding, matrix
+├── framework/          # ontology and general theory
+├── resources/          # resource stocks and latent possibility
+├── puissance/          # forms of effective capability
+├── relations/          # relational forms of power
+├── domains/            # where power operates
+├── dynamics/           # formation, conversion, returns, capture, evolution...
+├── constitution/       # non-domination and counterpower architecture
+├── branch-ecology/     # variation, mobility, complementarity, replacement
+├── koa/                # component-by-component application
+├── assessment/         # audit methods and profiles
+├── cases/              # stress tests and examples
+├── schemas/            # machine-readable analytical structures
+├── sources/            # corpus, provenance, maturity and evidence
+├── research/           # external disciplinary roadmap
+└── GLOSSARY.md         # canonical terminology
+```
 
-- `framework/` — field definition, ontology, effective possibility, three-axis model, power ecology, pre-political chain, imperfection, constitutional thesis.
-- `dynamics/` — formation through mobilization, conversion, compounding, capture, counterpower, evolution, decay, and succession.
-- `resources/` — resource stocks and latent conditions.
-- `puissance/` — effective mobilizable capacities.
-- `relations/` — relational power mechanisms.
-- `domains/` — political, economic, epistemic, media, technical, administrative, narrative, cognitive, mnemonic, and other domains.
-- `constitution/` — non-domination, authority, conversion firewalls, counterpowers, federation, founder decentering.
-- `branch-ecology/` — lineage, branch mobility, complementarity, dominance, recombination, replacement.
-- `koa/` — primary systems case.
-- `assessment/` — qualitative-first audit method and profiles.
-- `cases/` — applied examples and stress tests.
-- `schemas/` — machine-readable analytical structures.
-- `sources/` — provenance and source-status rules.
-- `research/` — external disciplinary context, kept separate from the supplied corpus.
+## Wiki vs repo
 
-## Wiki relationship
+Use the **wiki** to learn, navigate, and understand how concepts fit together. Use the **repo** when you need canonical wording, schemas, claim status, source mapping, or implementation-oriented evidence.
 
-Every source-derived wiki page shows its canonical repository path near the top. Wiki summaries are not substitutes for the repository documents when performing a formal audit or proposing changes to the framework.
+The wiki intentionally merges some short repo documents so that one concept has one reader-facing destination. It does not replace the canonical source files.
+
+> **Canonical repo sources:** `TREE.md`, `README.md`
 
 ---
 
-[[Home]] · [[Sources and Provenance]] · [[Technical Evidence Map]]
+[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)

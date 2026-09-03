@@ -1,8 +1,5 @@
 # Authority Architecture: Scope, Separation, and Centrality
 
-> **Wiki layer.** Canonical repository source: `constitution/authority-architecture.md`  
-> Status: **CURRENT-CORE** · Claim type: **ANALYTICAL-RECONSTRUCTION** · Scope: **GENERAL**
-
 Legitimate authority should specify domain, function, jurisdiction, duration, basis, conditions, review, delegation, and revocation.
 
 Authority in one domain should not automatically travel to another. A technical maintainer may authorize releases without deciding political outcomes. An expert may provide domain-bounded advice without receiving universal civic superiority.
@@ -26,6 +23,8 @@ Important distinctions:
 
 The constitutional question is whether actors can verify, substitute, reproduce, branch, and continue when the center changes or fails.
 
+> **Canonical repo source:** `constitution/authority-architecture.md`
+
 ---
 
-**Navigation:** [[← Previous|Non-Domination-and-Terminality]] · [[Home]] · [[Next →|Power-Conversion-Firewalls]]
+[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)

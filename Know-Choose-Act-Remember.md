@@ -1,8 +1,5 @@
 # Know → Choose → Act → Remember
 
-> **Wiki layer.** Canonical repository source: `koa/know-choose-act-remember.md`  
-> Status: **CURRENT-CORE** · Claim type: **ANALYTICAL-RECONSTRUCTION** · Scope: **GENERAL**
-
 The kOA loop is a capability-regeneration cycle.
 
 ### Know
@@ -19,6 +16,8 @@ Transform experience into reusable memory that lowers the cost of future action.
 
 The political value lies in the **transitions**, because each transition can become a bottleneck or locus of power.
 
+> **Canonical repo source:** `koa/know-choose-act-remember.md`
+
 ---
 
-**Navigation:** [[← Previous|kOA-System-Map]] · [[Home]] · [[Next →|SemantiK-and-SenTient]]
+[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)

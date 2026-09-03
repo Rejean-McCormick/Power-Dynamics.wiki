@@ -1,18 +1,18 @@
 # GitHub Wiki Setup
 
-This directory is ready to use as the content of a GitHub Wiki repository.
+This directory is ready to be used as the separate Git repository behind a GitHub Wiki.
 
-Typical workflow after enabling the Wiki on GitHub:
+## Recommended publication flow
 
-```bash
-git clone <repository>.wiki.git
-cp -R Power-Dynamics-v4.wiki/* <repository>.wiki/
-cd <repository>.wiki
-git add .
-git commit -m "Build Power Dynamics v4 wiki"
-git push
-```
+1. Enable the Wiki in the main `Power-Dynamics` repository.
+2. Clone the wiki repository created by GitHub (normally `<repo>.wiki.git`).
+3. Copy the contents of this directory into that clone.
+4. Commit and push.
 
-GitHub uses `Home.md` as the wiki landing page and `_Sidebar.md` / `_Footer.md` for global navigation.
+GitHub Wiki uses `Home.md` as the landing page and `_Sidebar.md` / `_Footer.md` as navigation chrome.
 
-Before pushing into an existing wiki, review any local pages you want to preserve.
+## Maintenance rule
+
+The main Power Dynamics repository remains canonical. The wiki is a guided reading layer. When terminology changes, update `GLOSSARY.md` in the main repo first, then propagate the reader-facing version here.
+
+The pages include **Canonical repo source** notes to make that relationship explicit.

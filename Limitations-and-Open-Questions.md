@@ -1,32 +1,41 @@
 # Limitations and Open Questions
 
-Power Dynamics explicitly rejects the idea that its current vocabulary, kOA implementations, credibility signals, ethical readings, branch comparisons, or institutional designs are final.
+Power Dynamics is deliberately ambitious, but the v5 repository does not claim that every capability, measurement, governance mechanism, or deployment path is complete or final.
 
-## Measurement limits
+## Measurement remains approximate
 
-Competence, ethics, credibility, legitimacy, truth, social value, and branch quality cannot be perfectly reduced to a universal scalar. The framework therefore prefers explicit evidence, scoped readings, uncertainty, provenance, multiple dimensions, and contestability over totalizing scores.
+Competence, ethics, truth, credibility, contribution, legitimacy, and branch quality cannot be perfectly compressed into a score. The canonical rule is:
 
-## Formal capability vs effective capability
+> **observed evidence → interpretation policy → scoped reading → uncertainty / limitations → governed use**
 
-A right to exit is not necessarily effective exit. A formal fork is not necessarily a viable branch. A transparent policy can remain inaccessible through complexity. A technically open system can still become practically terminal through network effects, brand dominance, scarce expertise, signing keys, or institutional dependence.
+Therefore `score ≠ person`, `score ≠ competence`, `credibility ≠ truth`, and `dominance ≠ quality`.
 
-## Technical evidence gap
+## Architecture is not deployment evidence
 
-The conceptual corpus is stronger than the current direct technical audit evidence for some mechanisms. Formal analysis should eventually inspect live specifications and implementations for Kristal trust roots and reader policies, EkoH score configuration, SmartVote lens registries and defaults, Orgo RBAC/routing/escalation, Konnaxion discovery/moderation, Capsule signing/update/rollback, brand/trademark governance, and founder-controlled infrastructure. See [[Technical Evidence Map]].
+A concept can be coherent before all implementation surfaces have been audited. The [Technical Evidence Map](Technical-Evidence-Map.md) identifies places where the theory should eventually be tied to concrete trust roots, registries, reader policies, RBAC, routing, escalation, signing keys, defaults, moderation rules, update mechanisms, and portability tests.
 
-## Evolution is expected
+## Forkability can be formal but ineffective
 
-The framework treats disagreement, branching, demonstration, recombination, and replacement as normal. No dominant branch becomes true merely by being dominant. The aim is **governable imperfection**, not final authority.
+Open source does not automatically guarantee practical branch mobility. Network effects, trademarks, signing keys, identity systems, discoverability, hosting, data portability, and migration costs can leave alternatives formally permitted but practically weak.
 
-## Open research questions
+## Successful capability creates new power
 
-- How should branch mobility be assessed without creating a single branch-quality score?
-- How can conversion firewalls be tested empirically across domains?
-- How should effective exit cost be compared across technical, social, economic, and reputational dependencies?
-- When does useful centrality become terminal dependence?
-- How should compounding returns be distributed so that collective activity does not simply concentrate future control?
-- How should AI-mediated cognition remain powerful without becoming hidden policy?
+Every empowerment mechanism can create a new locus of power. Discoverability, credibility, memory, AI, workflow, federation infrastructure, and brand all need continued constitutional analysis as they scale.
+
+## Scale changes the problem
+
+A mechanism that is harmless or easily contestable in a small community may become infrastructural at large scale. Externalities, lock-in, standard-setting, and coordination dependence can emerge from success rather than malicious intent.
+
+## Branch evolution has trade-offs
+
+Plurality can produce learning, but excessive fragmentation can destroy interoperability and shared memory. The framework therefore seeks **plurality without fragmentation**, not maximal divergence.
+
+## Current direction
+
+The strongest next layer of evidence is technical: show precisely where power is encoded in schemas, defaults, policies, keys, registries, moderation, routing, ranking, signatures, update paths, and exit mechanisms.
+
+> **Canonical repo sources:** `STATUS.md`, `sources/technical-evidence-map.md`, `framework/07-imperfection-and-plurality.md`, `branch-ecology/README.md`, `dynamics/11-externalities-and-scale.md`
 
 ---
 
-[[Imperfection and Plurality]] · [[Branch Ecology]] · [[Non Domination and Terminality]] · [[Research Layer]]
+[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)

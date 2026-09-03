@@ -1,4 +1,1 @@
----
-[[Home]] · [[Glossary]] · [[Three Axis Model]] · [[Power Analysis Method]] · [[Sources and Provenance]]
-
-*Power Dynamics v4 Wiki — explanation and navigation layer; the main repository remains canonical.*
+**Power Dynamics v5** · [Power Show](Power-Show.md) · [Glossary](Glossary.md) · [Repository Map](Repository-Map.md)

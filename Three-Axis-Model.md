@@ -1,8 +1,5 @@
 # Three-Axis Model
 
-> **Wiki layer.** Canonical repository source: `framework/03-three-axis-model.md`  
-> Status: **CURRENT-CORE** · Claim type: **ANALYTICAL-RECONSTRUCTION** · Scope: **GENERAL**
-
 Every Power Dynamics analysis should locate a phenomenon on three axes.
 
 ## Axis 1 — Ontological state
@@ -19,6 +16,8 @@ Economic, monetary, political, epistemic, semantic, informational, reputational,
 
 A media organization can therefore be strong in distribution and agenda power while a state is stronger in legal enforcement. “More powerful” without a domain and mechanism is incomplete.
 
+> **Canonical repo source:** `framework/03-three-axis-model.md`
+
 ---
 
-**Navigation:** [[← Previous|Effective-Possibility]] · [[Home]] · [[Next →|Power-Ecology]]
+[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)

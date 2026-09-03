@@ -1,50 +1,51 @@
 # Getting Started
 
-Power Dynamics is easiest to understand by keeping three questions separate.
+Power Dynamics has a deliberate order: **show first, theory second**. The repository contains a general theory of capability and power, but the wiki begins with the concrete question that motivated the project:
 
-## 1. What kind of thing is this?
+> **What can kOA make possible?**
 
-Use the ontology:
+## Fastest route — 20 minutes
 
-> **Resource → Potential → Capacity → Puissance → Power Relation → Effect → Return**
+Read:
 
-A codebase is a resource. The ability to deploy it is capacity. The ability to deploy it now under real conditions is technical puissance. If access to that deployment changes what others can do, a power relation exists.
+1. [Power Show](Power-Show.md)
+2. [Capability Spectrum](Capability-Spectrum.md)
+3. [Composition Engine](Composition-Engine.md)
+4. [Compounding Engine](Compounding-Engine.md)
+5. [Governance After Capability](Governance-After-Capability.md)
 
-## 2. What is happening to it?
+That gives the core story: kOA creates capability, components multiply one another, action leaves reusable returns, and successful capability creates relations of power that require constitutional design.
 
-Use the dynamics:
+## Theory route
 
-- formation;
-- mobilization;
-- composition;
-- conversion;
-- returns and reinvestment;
-- compounding;
-- concentration, stacking, capture;
-- counterpower;
-- diversification and branch evolution;
-- decay, transfer, succession.
+Read:
 
-## 3. Where does it operate?
+[Core Ontology](Core-Ontology.md) → [Effective Possibility](Effective-Possibility.md) → [Three-Axis Model](Three-Axis-Model.md) → [Power Ecology](Power-Ecology.md) → [Dynamics](Dynamics.md).
 
-Use domains. Media and states, for example, cannot be meaningfully compared on one scalar. Media may dominate attention and framing while states dominate legal enforcement and taxation.
+Use this route when analyzing money, media, institutions, platforms, expertise, reputation, AI, workflows, or other systems beyond kOA.
 
-## Recommended sequence
+## kOA route
 
-[[Glossary]] → [[Core Ontology]] → [[Three Axis Model]] → [[Dynamics]] → [[Power Domains]] → [[Power Constitution]]
+Read [kOA System Map](kOA-System-Map.md), then move through [Kristal](Kristal.md), [Konnaxion](Konnaxion.md), [Koali and EkoH](Koali-and-EkoH.md), [SmartVote](SmartVote.md), [Orgo](Orgo.md), [Semantic Layer](Semantic-Layer.md), [AI and Cognitive Puissance](AI-and-Cognitive-Puissance.md), and [Capsules and Federation](Capsules-and-Federation.md).
 
-Then choose a path:
+## Governance route
 
-- [[Branch Ecology]] for pluralism and evolutionary governance;
-- [[kOA as a Power Ecology]] for the primary systems case;
-- [[Power Analysis Method]] for audit work;
-- [[Case Studies]] for applied examples;
-- [[Genealogy of the Power Model]] for historical evolution of the corpus.
+Read [Power Constitution](Power-Constitution.md) → [Power Conversion Firewalls](Power-Conversion-Firewalls.md) → [Counterpowers and Legibility](Counterpowers-and-Legibility.md) → [Exit, Portability and Federation](Exit-Portability-and-Federation.md) → [Branch Ecology](Branch-Ecology.md).
 
-## A rule for reading the wiki
+## Audit route
 
-Do not treat convenient shorthand as ontology. “Economic power,” “brand power,” “knowledge power,” or “media power” may refer to a mixture of resource stocks, puissance, mediation, and relational effects. The analysis should unpack the chain rather than assume the label explains it.
+Use [Capability Show Profile](Capability-Show-Profile.md) when you want to demonstrate a capability without overselling it. Use [Power Analysis Method](Power-Analysis-Method.md) and [Power Balance Sheet](Power-Balance-Sheet.md) when you want to locate dependencies, conversions, returns, capture risks, and counterpowers.
+
+## One rule to keep in mind
+
+Do not collapse useful capacity into authority:
+
+> **Resource ≠ Potential ≠ Capacity ≠ Puissance ≠ Power.**
+
+See the [Glossary](Glossary.md) for canonical terminology.
+
+> **Canonical repo sources:** `README.md`, `POWER-SHOW.md`, `GLOSSARY.md`
 
 ---
 
-**Previous:** [[Home]] · **Next:** [[Glossary]]
+← [Home](Home.md) · [Home](Home.md) · [Power Show](Power-Show.md) →

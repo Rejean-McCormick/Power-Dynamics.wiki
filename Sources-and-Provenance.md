@@ -1,7 +1,9 @@
-# Sources and Provenance
+# Sources, Provenance and Epistemic Status
 
-> **Wiki layer.** Canonical repository source: `sources/README.md`  
-> Status: **CURRENT-CORE** · Claim type: **ANALYTICAL-RECONSTRUCTION** · Scope: **GENERAL**
+Power Dynamics separates where a claim came from, how mature it is, and what kind of claim it is. The framework should never silently turn a legacy proposal into current doctrine or an analytical reconstruction into a source quotation.
+
+
+## Source layer
 
 The supplied corpus is the repository's primary evidence base.
 
@@ -16,6 +18,30 @@ The repo distinguishes:
 
 The source corpus contains real internal tensions. These should not be silently reconciled.
 
+
+## Epistemic rules
+
+1. Preserve source terminology when summarizing a source.
+2. Label reconstructions and new concepts explicitly.
+3. Do not silently convert legacy proposals into current principles.
+4. Preserve disagreements among current documents.
+5. Treat technical claims about current implementation as provisional unless supported by direct specifications or code.
+6. Avoid treating analytical thesis drafts as canonical technical specifications.
+7. Do not infer perfect measurement of competence, ethics, credibility, legitimacy, or truth from the presence of a scoring mechanism.
+8. Use source IDs for provenance and technical evidence for implementation claims.
+
+
+## Source status
+
+`CURRENT-CORE` and `CURRENT-EXPERIMENTAL` describe recent design direction. `LEGACY-PROPOSAL` identifies earlier proposals retained for historical and stress-test value. `ANALYTICAL-RECONSTRUCTION` identifies synthesis rather than primary architecture.
+
+Status is not truth ranking. A legacy proposal can still expose a useful mechanism, and a recent analytical document is not automatically a canonical technical specification.
+
+See [Corpus Map](Corpus-Map.md) for per-source classification.
+
+
+> **Canonical repo source:** `sources/README.md`, `sources/epistemic-rules.md`, `sources/source-status.md`
+
 ---
 
-**Navigation:** [[Home]] · [[Next →|Corpus-Map]]
+[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)

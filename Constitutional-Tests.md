@@ -1,8 +1,5 @@
 # Constitutional Tests
 
-> **Wiki layer.** Canonical repository source: `assessment/constitutional-tests.md`  
-> Status: **CURRENT-CORE** · Claim type: **ANALYTICAL-RECONSTRUCTION** · Scope: **GENERAL**
-
 Stress-test a system with adversarial questions:
 
 - What if the maintainer becomes hostile?
@@ -17,6 +14,8 @@ Stress-test a system with adversarial questions:
 
 The objective is not perfect immunity but non-terminal failure modes.
 
+> **Canonical repo source:** `assessment/constitutional-tests.md`
+
 ---
 
-**Navigation:** [[← Previous|Branch-Comparison]] · [[Home]] · [[Next →|Dependency-and-Exit-Audit]]
+[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)

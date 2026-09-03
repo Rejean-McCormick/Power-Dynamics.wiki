@@ -1,29 +1,49 @@
 # FAQ
 
-## Is Power Dynamics only about domination?
-No. It studies capability creation, puissance, enabling relations, coordination, influence, dependence, domination, returns, compounding, counterpower, and evolution.
+## Is Power Dynamics a theory of domination?
 
-## Is puissance just another word for power?
-No. **Puissance** is effective mobilizable capacity. **Power** is relational: it appears when that puissance changes another actor's effective possibilities.
+No. It studies constructive capability as seriously as constraint. The project begins with the kOA Power Show: how people and collectives become more capable. Domination enters when consequential power becomes arbitrary, cross-domain, difficult to verify, impossible to contest, or effectively inescapable.
+
+## Why use the French word *puissance* in an English framework?
+
+Because it prevents a useful distinction from collapsing. `Puissance` means effectively mobilizable capacity. `Power` is reserved for relational effects on another actor’s effective possibilities.
 
 ## Is money power?
-Not automatically. Money is an economic resource stock. It can support liquid capacity and economic puissance, which can then create purchasing, bargaining, allocation, or political power relations.
 
-## Does plurality mean all branches are equally true?
-No. Branches can differ in evidence, scope, context, method, performance, adoption, and compatibility. Plurality preserves comparison and meaningful alternatives without requiring a universal winner.
+Not automatically. Money is a resource stock. Under real conditions it can become economic puissance, which can then create bargaining, allocation, access, ownership, or influence relations.
 
-## Does forkability solve capture?
-Not by itself. Effective forkability requires portability, interoperability, discoverability, usable data, operating capacity, and realistic branch mobility.
+## Is expertise power?
 
-## Is kOA assumed to be perfect?
-No. kOA is the primary systems case and an evolving architecture. The framework explicitly studies its limitations, founder dependencies, conversion risks, and branch alternatives.
+Expertise is first an epistemic capacity. It becomes relational power when it changes standing, access, decisions, ranking, or authority. The framework therefore accepts `expertise → advice` while resisting `expertise → automatic sovereignty`.
 
-## Is a strong hub incompatible with non-domination?
-No. Functional centrality can be legitimate. The concern is whether a hub can convert its function into unchallengeable cross-domain control or terminal dependency.
+## Why is discoverability governance?
 
-## Why does the wiki distinguish sources from external research?
-To preserve provenance. The supplied corpus is the primary evidence base; external literature should challenge or situate it without silently rewriting it.
+Because what becomes visible is more likely to be read, cited, funded, reused, adopted, or acted upon. Ranking and discovery systems can therefore shape effective possibility before formal decisions occur.
+
+## Does kOA eliminate capture?
+
+No. It tries to make capture **non-terminal** through legibility, scoped authority, substitution, portability, exit, federation, and branch mobility.
+
+## Why allow strong hubs at all?
+
+Because useful centrality can lower coordination cost. The target is not flatness; it is `StrongHub + DistributedCapability + ReplicableWhole`. Functional centrality should not silently become total sovereignty.
+
+## Is the dominant branch the true branch?
+
+No. `dominance ≠ truth ≠ quality ≠ perfection`. Dominance may reflect network effects, timing, brand, compatibility, or accumulated support. Better or complementary branches need practical mobility, not only a formal right to fork.
+
+## What is the main kOA capability loop?
+
+> **Know → Choose → Act → Remember → Know better**
+
+The Power Show interprets the same loop as capability generation, composition, action, return, reinvestment, and compounding.
+
+## Where should I start?
+
+Start with [Power Show](Power-Show.md). If you want the rigorous vocabulary immediately afterward, read [Core Ontology](Core-Ontology.md) and the [Glossary](Glossary.md).
+
+> **Canonical repo sources:** `README.md`, `POWER-SHOW.md`, `GLOSSARY.md`, `PRINCIPLES.md`
 
 ---
 
-[[Home]] · [[Glossary]] · [[Limitations and Open Questions]]
+[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)

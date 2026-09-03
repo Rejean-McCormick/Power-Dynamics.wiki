@@ -1,8 +1,5 @@
 # Power Balance Sheet
 
-> **Wiki layer.** Canonical repository source: `assessment/power-balance-sheet.md`  
-> Status: **CURRENT-CORE** · Claim type: **ANALYTICAL-RECONSTRUCTION** · Scope: **GENERAL**
-
 A power balance sheet maps accumulated assets and dependencies without pretending they have one common unit.
 
 ### Assets / stocks
@@ -13,6 +10,8 @@ single providers, single maintainers, remote services, legal permissions, propri
 
 The purpose is to expose conversion pathways and terminal dependencies, not to produce a net “power score.”
 
+> **Canonical repo source:** `assessment/power-balance-sheet.md`
+
 ---
 
-**Navigation:** [[← Previous|System-Power-Profile]] · [[Home]] · [[Next →|Branch-Comparison]]
+[Home](Home.md) · [Power Show](Power-Show.md) · [Glossary](Glossary.md)

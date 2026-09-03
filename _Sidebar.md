@@ -1,116 +1,80 @@
 # Power Dynamics
 
-[[Home]]
-[[Getting Started]]
-[[Glossary]]
-[[FAQ]]
-[[Repository Map]]
+**Start**
+- [Home](Home.md)
+- [Getting Started](Getting-Started.md)
+- [The kOA Power Show](Power-Show.md)
 
-## Foundations
-- [[Field Definition|Field-Definition]]
-- [[Core Ontology|Core-Ontology]]
-- [[Effective Possibility|Effective-Possibility]]
-- [[Three Axis Model|Three-Axis-Model]]
-- [[Power Ecology|Power-Ecology]]
-- [[Pre Political Power|Pre-Political-Power]]
-- [[Stock Capacity Flow and Return|Stock-Capacity-Flow-and-Return]]
-- [[Imperfection and Plurality|Imperfection-and-Plurality]]
-- [[Constitutional Thesis|Constitutional-Thesis]]
-- [[Resources and Stocks|Resources-and-Stocks]]
-- [[Forms of Puissance|Forms-of-Puissance]]
-- [[Power Relations|Power-Relations]]
-- [[Power Domains|Power-Domains]]
+**Power Show**
+- [Capability Spectrum](Capability-Spectrum.md)
+- [Individual → Federation](From-Individual-to-Federation.md)
+- [Composition Engine](Composition-Engine.md)
+- [Compounding Engine](Compounding-Engine.md)
+- [Conversion Chains](Conversion-Chains.md)
+- [Pre-Political Power](Pre-Political-Power.md)
+- [Component Power Matrix](Component-Power-Matrix.md)
+- [Governance After Capability](Governance-After-Capability.md)
+- [Counterpower & Optionality](Counterpower-and-Optionality.md)
+- [Why kOA Is Not Just Software](Why-kOA-Is-Not-Just-Software.md)
 
-## Dynamics
-- [[Dynamics|Dynamics]]
-- [[Formation|Formation]]
-- [[Mobilization|Mobilization]]
-- [[Composition and Generated Puissance|Composition-and-Generated-Puissance]]
-- [[Conversion and Firewalls|Conversion-and-Firewalls]]
-- [[Returns Reinvestment and Compounding|Returns-Reinvestment-and-Compounding]]
-- [[Concentration Stacking and Capture|Concentration-Stacking-and-Capture]]
-- [[Counterpower Contestation and Exit|Counterpower-Contestation-and-Exit]]
-- [[Diversification and Evolution|Diversification-and-Evolution]]
-- [[Decay Dissipation and Loss|Decay-Dissipation-and-Loss]]
-- [[Transfer Succession and Inheritance|Transfer-Succession-and-Inheritance]]
-- [[Externalities and Scale|Externalities-and-Scale]]
+**Theory**
+- [Core Ontology](Core-Ontology.md)
+- [Effective Possibility](Effective-Possibility.md)
+- [Three-Axis Model](Three-Axis-Model.md)
+- [Power Ecology](Power-Ecology.md)
+- [Resources & Stocks](Resources-and-Stocks.md)
+- [Forms of Puissance](Forms-of-Puissance.md)
+- [Power Relations](Power-Relations.md)
+- [Power Domains](Power-Domains.md)
+- [Dynamics](Dynamics.md)
+- [Imperfection & Plurality](Imperfection-and-Plurality.md)
 
-## Constitution
-- [[Power Constitution|Power-Constitution]]
-- [[Non Domination and Terminality|Non-Domination-and-Terminality]]
-- [[Authority Architecture|Authority-Architecture]]
-- [[Power Conversion Firewalls|Power-Conversion-Firewalls]]
-- [[Counterpowers and Legibility|Counterpowers-and-Legibility]]
-- [[Revocability Exit and Portability|Revocability-Exit-and-Portability]]
-- [[Federation and Subsidiarity|Federation-and-Subsidiarity]]
-- [[Branch Evolution Constitution|Branch-Evolution-Constitution]]
-- [[Founder Decentering|Founder-Decentering]]
+**Constitution**
+- [Power Constitution](Power-Constitution.md)
+- [Authority Architecture](Authority-Architecture.md)
+- [Conversion Firewalls](Power-Conversion-Firewalls.md)
+- [Counterpowers & Legibility](Counterpowers-and-Legibility.md)
+- [Non-Domination & Terminality](Non-Domination-and-Terminality.md)
+- [Exit, Portability & Federation](Exit-Portability-and-Federation.md)
+- [Founder Decentering](Founder-Decentering.md)
 
-## Branch Ecology
-- [[Branch Ecology|Branch-Ecology]]
-- [[Branch Mobility|Branch-Mobility]]
-- [[Complementarity and Anti Dogma|Complementarity-and-Anti-Dogma]]
-- [[Improvement Support and Dominance|Improvement-Support-and-Dominance]]
-- [[Lineage and Competing Kristals|Lineage-and-Competing-Kristals]]
-- [[Recombination and Replacement|Recombination-and-Replacement]]
+**Evolution**
+- [Branch Ecology](Branch-Ecology.md)
+- [Branch Mobility](Branch-Mobility.md)
+- [Complementarity & Kristals](Complementarity-Branches-and-Kristals.md)
+- [Improvement, Support & Dominance](Improvement-Support-and-Dominance.md)
+- [Recombination & Replacement](Recombination-and-Replacement.md)
 
-## kOA
-- [[kOA as a Power Ecology|kOA-as-a-Power-Ecology]]
-- [[kOA System Map|kOA-System-Map]]
-- [[Know Choose Act Remember|Know-Choose-Act-Remember]]
-- [[SemantiK and SenTient|SemantiK-and-SenTient]]
-- [[Kristal|Kristal]]
-- [[Konnaxion|Konnaxion]]
-- [[Koali and EkoH|Koali-and-EkoH]]
-- [[SmartVote|SmartVote]]
-- [[Orgo|Orgo]]
-- [[Capsules and Federation|Capsules-and-Federation]]
-- [[AI and Cognitive Puissance|AI-and-Cognitive-Puissance]]
-- [[Multilingualism|Multilingualism]]
-- [[Brand Narrative and Affiliation|Brand-Narrative-and-Affiliation]]
-- [[Founder Power|Founder-Power]]
-- [[kOA Returns and Compounding|kOA-Returns-and-Compounding]]
+**kOA**
+- [kOA System Map](kOA-System-Map.md)
+- [Know → Choose → Act → Remember](Know-Choose-Act-Remember.md)
+- [Kristal](Kristal.md)
+- [Konnaxion](Konnaxion.md)
+- [Koali & EkoH](Koali-and-EkoH.md)
+- [SmartVote](SmartVote.md)
+- [Orgo](Orgo.md)
+- [Semantic Layer](Semantic-Layer.md)
+- [AI & Cognitive Puissance](AI-and-Cognitive-Puissance.md)
+- [Capsules & Federation](Capsules-and-Federation.md)
+- [Brand, Founder & Optionality](Brand-Founder-and-Optionality.md)
+- [Returns & Compounding](kOA-Returns-and-Compounding.md)
 
-## Assessment
-- [[Power Analysis Method|Power-Analysis-Method]]
-- [[System Power Profile|System-Power-Profile]]
-- [[Power Balance Sheet|Power-Balance-Sheet]]
-- [[Branch Comparison|Branch-Comparison]]
-- [[Constitutional Tests|Constitutional-Tests]]
-- [[Dependency and Exit Audit|Dependency-and-Exit-Audit]]
-- [[Flow Conversion and Capture Audit|Flow-Conversion-and-Capture-Audit]]
-- [[Temporal Evolution|Temporal-Evolution]]
+**Audit**
+- [Capability Show Profile](Capability-Show-Profile.md)
+- [Power Analysis Method](Power-Analysis-Method.md)
+- [System Power Profile](System-Power-Profile.md)
+- [Power Balance Sheet](Power-Balance-Sheet.md)
+- [Constitutional Tests](Constitutional-Tests.md)
 
-## Cases
-- [[Case Studies|Case-Studies]]
-- [[Unpublished Corpus as Epistemic Reservoir|Unpublished-Corpus-as-Epistemic-Reservoir]]
-- [[Media and State|Media-and-State]]
-- [[Desjardins Power Stacking|Desjardins-Power-Stacking]]
-- [[KingCoin Legacy Stress Test|KingCoin-Legacy-Stress-Test]]
-- [[Zero Skim Philanthropy|Zero-Skim-Philanthropy]]
-- [[SmartVote Discoverability|SmartVote-Discoverability]]
-- [[Recognition Loop|Recognition-Loop]]
-- [[Competing Kristals Case|Competing-Kristals-Case]]
-- [[Bootstrap kOA|Bootstrap-kOA]]
-- [[Brand Merchandise and Affiliation Case|Brand-Merchandise-and-Affiliation-Case]]
-- [[Founder Identity and Optionality|Founder-Identity-and-Optionality]]
-- [[AI Hidden Sovereignty|AI-Hidden-Sovereignty]]
+**Cases & Evidence**
+- [Case Studies](Case-Studies.md)
+- [Sources & Provenance](Sources-and-Provenance.md)
+- [Corpus Map](Corpus-Map.md)
+- [Technical Evidence Map](Technical-Evidence-Map.md)
+- [Research & Literature](Research-and-Literature.md)
 
-## History & Research
-- [[Genealogy of the Power Model|Genealogy-of-the-Power-Model]]
-- [[Dependency to Empowerment|Dependency-to-Empowerment]]
-- [[Central Correction to Non Domination|Central-Correction-to-Non-Domination]]
-- [[Founder to Protocol|Founder-to-Protocol]]
-- [[Research Layer|Research-Layer]]
-- [[Disciplinary Map|Disciplinary-Map]]
-- [[Literature Roadmap|Literature-Roadmap]]
-
-## Sources
-- [[Sources and Provenance|Sources-and-Provenance]]
-- [[Corpus Map|Corpus-Map]]
-- [[Epistemic Rules|Epistemic-Rules]]
-- [[Source Status|Source-Status]]
-- [[Technical Evidence Map|Technical-Evidence-Map]]
-
-## Meta
-- [[Limitations and Open Questions]]
+**Reference**
+- [Glossary](Glossary.md)
+- [Limitations & Open Questions](Limitations-and-Open-Questions.md)
+- [Repository Map](Repository-Map.md)
+- [FAQ](FAQ.md)
