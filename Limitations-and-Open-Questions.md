@@ -39,3 +39,7 @@ The strongest next layer of evidence is technical: show precisely where power is
 ---
 
 [Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)
+
+## Power-routing implementation gap
+
+Several power-sharing mechanisms are architectural intentions whose effective implementation still needs direct evidence. In particular, Koali ownership decoupling requires specifications for plural distributions, portability, interoperability, registries, signing, discovery, and brand/protocol separation.

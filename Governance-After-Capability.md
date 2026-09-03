@@ -17,6 +17,17 @@ Generate puissance
 → let governance itself evolve
 ```
 
+## Governance can redirect power before constraining it
+
+The constitutional architecture has two jobs:
+
+1. **redirect useful leverage toward distributed capability where possible;**
+2. **preserve counterpower where concentration still occurs.**
+
+Examples include protocolizing founder knowledge, making Koali plural and reproducible, publishing ethical constraints in narrative, separating expertise from sovereignty, and turning central infrastructure into self-hostable local capability.
+
+Read [Power Routing & Sharing](Power-Routing-and-Sharing).
+
 ## Four core counterpowers
 
 > **Verification + Contestation + Substitution + Exit**

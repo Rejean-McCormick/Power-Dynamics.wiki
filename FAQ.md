@@ -47,3 +47,10 @@ Start with [Power Show](Power-Show). If you want the rigorous vocabulary immedia
 ---
 
 [Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)
+
+
+## Does kOA try to keep all the power it generates?
+
+No. A major design theme is **power routing**: protocolization, plural distributions, self-hosting, advisory separation, branch mobility, public ethical self-binding, and democratic allocation redirect capability and leverage toward participants, communities, protocols, and alternatives rather than treating terminal platform ownership as the objective.
+
+See [Power Routing & Sharing](Power-Routing-and-Sharing).

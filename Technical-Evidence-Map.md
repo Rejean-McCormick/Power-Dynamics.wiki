@@ -36,3 +36,7 @@ Also inspect release permissions, publication gates, queueing, rate limits, rank
 ---
 
 [Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)
+
+## Koali protocolization / ownership decoupling
+
+To verify the current design intention, the repo still needs direct technical evidence for the common kernel, evidence portability, distribution identity, policy versioning, fork procedure, discovery/registry design, signing governance, and the relationship between official branding and alternative implementations.

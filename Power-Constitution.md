@@ -56,3 +56,13 @@ Useful centers are compatible with this model. The issue is not centrality itsel
 ---
 
 ← [Governance After Capability](Governance-After-Capability) · [Home](Home) · [Branch Ecology](Branch-Ecology) →
+
+## Redirect before restraining
+
+The constitution is not only a brake. It also governs **where generated leverage is routed**.
+
+> **Generate → Route → Scope → Bind → Verify → Contest → Substitute → Exit → Fork → Evolve**
+
+Public ethical self-binding, protocolization, Koali plurality, advice without sovereignty, portability, self-hosting, democratic allocation, and branch mobility are therefore constitutional mechanisms, not merely product features.
+
+Read [Power Routing & Sharing](Power-Routing-and-Sharing).

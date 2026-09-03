@@ -411,3 +411,24 @@ Earlier drafts used several useful but broader expressions. They remain meaningf
 ---
 
 ← [Capability Show Profile](Capability-Show-Profile) · [Home](Home)
+
+
+## Power routing and sharing
+
+**Power routing** — explicit design of where generated capability, authority, returns, optionality, visibility, and interpretive leverage are allowed to accumulate.
+
+**Power redirection** — deliberate change in the default destination or conversion path of leverage.
+
+**Power sharing** — conditions under which multiple actors can effectively use a capability or participate in a right without requiring exclusive ownership by one actor.
+
+**Power devolution** — durable transfer of effective control from a central locus toward local or plural loci.
+
+**Self-binding** — public, procedural, contractual, or technical constraints adopted by an actor or institution that make later exercises of power more legible, contestable, or limited.
+
+**Narrative self-binding** — use of the same narrative channel that creates symbolic influence to publish ethical limits and anti-capture principles.
+
+**Protocolization** — conversion of tacit or founder-centric capability into explicit specifications, schemas, artifacts, tests, and reproducible behavior that others can implement independently.
+
+**Ownership decoupling** — separation of a useful function from exclusive ownership of the implementation, brand, registry, or operator that first instantiated it.
+
+**Capability commons** — reusable capability that multiple actors can access, reproduce, improve, or instantiate without one terminal owner of the function.

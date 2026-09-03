@@ -6,6 +6,49 @@ kOA is designed to make people, groups, organizations, and federations dramatica
 
 > **Power Dynamics is both a map of what kOA can make possible and a theory of what happens when those capabilities become socially consequential.**
 
+
+## What makes kOA immensely powerful?
+
+> **kOA closes and compounds the full lifecycle of collective capability.**
+
+Its strength is not one module. It comes from combining many forms of puissance that normally remain separated and making them reinforce one another.
+
+> **Breadth × Composition × Closure × Memory × Compounding × Replication**
+
+```text
+Distributed resources
+→ structured meaning and knowledge
+→ discovery and credibility
+→ judgment and decision
+→ governed coordination
+→ execution
+→ reusable returns
+→ greater future capability
+→ repeat
+```
+
+The key claim is simple: **kOA can make a collective more capable because it has acted before.**
+
+## Where does the power go?
+
+The design also includes mechanisms for **redirecting and sharing the leverage it creates** rather than allowing every successful function to terminate in one founder, platform, registry, or operator.
+
+```text
+Generate
+→ Compose
+→ Compound
+→ Route
+→ Share
+→ Bind
+→ Contest
+→ Fork
+→ Evolve
+```
+
+Examples include ethical self-binding inside fiction, protocolization of founder knowledge, plural and duplicable Koali distributions, advice without sovereignty, portable knowledge, self-hosting and federation, democratic allocation, and branch mobility.
+
+Read [Power Routing & Sharing](Power-Routing-and-Sharing).
+
 ## Start with the show
 
 The fastest path is:
@@ -15,7 +58,8 @@ The fastest path is:
 3. [Composition Engine](Composition-Engine)
 4. [Compounding Engine](Compounding-Engine)
 5. [Component Power Matrix](Component-Power-Matrix)
-6. [Governance After Capability](Governance-After-Capability)
+6. [Power Routing & Sharing](Power-Routing-and-Sharing)
+7. [Governance After Capability](Governance-After-Capability)
 
 The central loop is:
 
@@ -33,6 +77,8 @@ Preserve returns
 Reinvest
         ↓
 Compound
+        ↓
+Route / share / self-bind
         ↓
 Power relations emerge
         ↓
@@ -90,11 +136,11 @@ The constitutional shorthand is:
 
 **I want the theory.** Read [Core Ontology](Core-Ontology), [Three-Axis Model](Three-Axis-Model), [Power Ecology](Power-Ecology), [Power Relations](Power-Relations), and [Dynamics](Dynamics).
 
-**I want the governance model.** Read [Power Constitution](Power-Constitution), [Power Conversion Firewalls](Power-Conversion-Firewalls), [Counterpowers and Legibility](Counterpowers-and-Legibility), and [Non-Domination and Terminality](Non-Domination-and-Terminality).
+**I want the governance model.** Read [Power Routing & Sharing](Power-Routing-and-Sharing), [Power Constitution](Power-Constitution), [Power Conversion Firewalls](Power-Conversion-Firewalls), [Counterpowers and Legibility](Counterpowers-and-Legibility), and [Non-Domination and Terminality](Non-Domination-and-Terminality).
 
 **I want kOA component by component.** Start with [kOA System Map](kOA-System-Map) and [Component Power Matrix](Component-Power-Matrix).
 
-**I want to audit a system.** Use [Capability Show Profile](Capability-Show-Profile), [Power Analysis Method](Power-Analysis-Method), [Power Balance Sheet](Power-Balance-Sheet), and [Constitutional Tests](Constitutional-Tests).
+**I want to audit a system.** Use [Capability Show Profile](Capability-Show-Profile), [Power Routing Audit](Power-Routing-Audit), [Power Analysis Method](Power-Analysis-Method), [Power Balance Sheet](Power-Balance-Sheet), and [Constitutional Tests](Constitutional-Tests).
 
 ## Canonical vocabulary
 

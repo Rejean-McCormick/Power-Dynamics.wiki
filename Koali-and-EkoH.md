@@ -17,3 +17,12 @@ Signals should be domain-bounded, evidence-linked, versioned, contestable, and p
 ---
 
 [Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)
+
+
+## Power-sharing direction
+
+The design direction is not one universal owner of credibility.
+
+Koali is intended to become **duplicable, shareable, branchable, and capable of plural distributions**, so useful credibility infrastructure can move from personal property toward an interoperable protocol ecology.
+
+Read [Koali: From Property to Protocol](Koali-From-Property-to-Protocol).

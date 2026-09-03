@@ -17,3 +17,12 @@ Useful phases include founder sovereignty, constitutional constraints, maintaine
 ---
 
 [Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)
+
+
+## From founder power to ecosystem capability
+
+The target is not merely less founder power. It is conversion:
+
+> **Founder-powered → Architecture-powered → Protocol-powered → Ecosystem-powered**
+
+Documentation, reproducibility, self-hosting, Koali plurality, branch mobility, and public ethical self-binding redirect founder-specific assets into capability others can use independently.

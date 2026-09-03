@@ -35,3 +35,12 @@ If recognition later grows, disclosure can convert optionality into attention or
 ---
 
 [Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)
+
+
+## Narrative self-binding and symbolic-capital sharing
+
+The fiction explicitly publishes ethical constraints and anti-domination norms. It also redirects symbolic returns through public recognition, sharing merit, self-mockery, rejection of dogma, documentation, transmission, and passing the baton.
+
+That makes the narrative layer a **power-sharing mechanism**, not only a persuasion mechanism.
+
+Read [Ethical Fiction as Self-Binding](Ethical-Fiction-as-Self-Binding) and [Power Routing & Sharing](Power-Routing-and-Sharing).

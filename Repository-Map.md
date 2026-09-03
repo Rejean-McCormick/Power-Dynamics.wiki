@@ -34,3 +34,10 @@ The wiki intentionally merges some short repo documents so that one concept has 
 ---
 
 [Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)
+
+## v5.1 power-routing additions
+
+- [Power Routing & Sharing](Power-Routing-and-Sharing)
+- [Ethical Fiction as Self-Binding](Ethical-Fiction-as-Self-Binding)
+- [Koali: From Property to Protocol](Koali-From-Property-to-Protocol)
+- [Power Routing Audit](Power-Routing-Audit)

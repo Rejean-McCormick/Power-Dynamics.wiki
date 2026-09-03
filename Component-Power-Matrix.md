@@ -6,22 +6,22 @@ Every kOA component should be read in three steps:
 2. **What puissance does it create?**
 3. **What power relations can emerge around successful use?**
 
-| Component | Generated / amplified puissance | Possible power relations | Constitutional counterweights |
-|---|---|---|---|
-| SemantiK / SenTient | semantic structuration, ambiguity resolution, translation | classification, ontology, admissibility, framing | explicit ontology, provenance, contestable categories, alternatives |
-| Kristal | epistemic + mnemonic puissance | canonization, validation, trust-root, standard-setting power | provenance, lineage, reader policies, competing Kristals, portable artifacts |
-| Konnaxion | collective, network, communication, discovery puissance | ranking, moderation, access, visibility, agenda power | transparent policies, portability, federation, alternative discovery layers |
-| Koali / EkoH | credibility legibility | recognition, standing, certification, opportunity power | domain-bounded criteria, history, plurality of models, contestation |
-| SmartVote | comparative and deliberative puissance | lens, default, weighting, discoverability influence | preserve baseline, separate advisory readings, deterministic calculation, explicit lenses |
-| Orgo | operational and administrative puissance | routing, assignment, escalation, timing, closure power | scoped roles, audit trails, appeal, explicit workflow rules, revocability |
-| Capsules / federation | deployment, replication, substitution, local-operation puissance | signing, update, compatibility, registry power | verifiable packages, rollback, multiple hosts, branchability, key governance |
-| AI | cognitive throughput and synthesis puissance | hidden framing, prioritization, interpretation, dependency | bounded roles, provenance, human-governed policy, reproducible non-AI paths where required |
-| Brand / narrative | recognition, affiliation, distribution, fundraising puissance | attention, legitimacy-by-association, trademark gatekeeping | separate protocol commons from brand stewardship; brand ≠ truth |
-| Multilingual layer | semantic access and distribution puissance | translation framing, language inclusion/exclusion | explicit source links, multilingual review, local semantic control |
+| Component | Generated / amplified puissance | Possible power relations | Power-routing / sharing mechanisms | Counterweights |
+|---|---|---|---|---|
+| SemantiK / SenTient | semantic structuration, ambiguity resolution, translation | classification, ontology, framing | explicit ontologies + local semantic control | provenance, contestable categories, alternatives |
+| Kristal | epistemic + mnemonic puissance | canonization, validation, standard-setting | portable artifacts, lineage, competing Kristals | provenance, reader policies, migration |
+| Konnaxion | collective, network, discovery puissance | ranking, moderation, visibility, agenda | portability, federation, alternative discovery paths | transparent policies, export, alternatives |
+| Koali / EkoH | credibility legibility | standing, certification, opportunity | duplicable/shareable Koali distributions + portable evidence | plural models, contestation, interoperability |
+| SmartVote | comparative and deliberative puissance | weighting, defaults, discoverability | expertise routed into advisory readings | preserved baseline, deterministic lenses |
+| Orgo | operational puissance | routing, assignment, escalation, closure | explicit roles distribute operational agency | audit, appeal, revocability |
+| Capsules / federation | replication and local-operation puissance | signing, update, registry | central capability converted into local autonomy | verification, rollback, multiple hosts |
+| AI | cognitive amplification | framing, prioritization, dependency | assistance under explicit policy rather than model sovereignty | provenance, bounded roles, human authority |
+| Brand / narrative | affiliation, distribution, fundraising | attention, legitimacy-by-association | ethical self-binding, attribution, protocol/brand separation | brand ≠ truth, criticism, separate stewardship |
+| Multilingual layer | semantic access | translation framing, inclusion/exclusion | local semantic control + multilingual access | source links, review, non-equivalence notes |
 
 ## The design goal
 
-> **Increase the left column aggressively while making the middle column legible and the right column effective.**
+> **Increase generated puissance aggressively, route it deliberately, make resulting power relations legible, and keep counterpower effective.**
 
 This is the shortest summary of the repo's normative architecture.
 

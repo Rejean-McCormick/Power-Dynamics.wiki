@@ -45,3 +45,7 @@ See [Corpus Map](Corpus-Map) for per-source classification.
 ---
 
 [Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)
+
+## Architect-confirmed design
+
+Some current design intentions are explicitly confirmed during repository development but are not yet represented by a canonical specification in the supplied corpus. The repo labels these `USER-CONFIRMED-DESIGN` rather than silently presenting them as source-derived or implemented facts. Koali ownership decoupling is currently in this category.

@@ -6,7 +6,23 @@ kOA is not one application. It is a composable knowledge-to-action architecture.
 
 ## The headline
 
-> **kOA turns dispersed human, informational, technical, institutional, and computational resources into cumulative collective puissance.**
+> **kOA turns dispersed human, informational, technical, institutional, and computational resources into cumulative collective puissance — then preserves enough of the returns to make the next cycle stronger.**
+
+
+## The six multipliers
+
+kOA becomes immensely powerful through six interacting properties:
+
+1. **Breadth** — many capability domains, not one isolated function.
+2. **Composition** — those capabilities reinforce one another.
+3. **Closure** — knowing connects to choosing, acting, remembering, and knowing better.
+4. **Memory** — action leaves reusable knowledge, reasons, tools, evidence, and institutional learning.
+5. **Compounding** — those returns strengthen later cycles.
+6. **Replication** — capability can move beyond one founder, team, deployment, or institution.
+
+> **Breadth × Composition × Closure × Memory × Compounding × Replication**
+
+A seventh property governs the political direction of that strength: **outward routing**. kOA is designed to make more of the resulting capability usable by others rather than treating central ownership as the objective.
 
 It seeks to make people and groups better able to:
 
@@ -128,6 +144,46 @@ Federation
 ```
 
 The ambition is not to centralize all capability. It is to let capability scale **without requiring total sovereignty to scale with it**.
+
+
+
+## Power routing: strength without hoarding
+
+The Power Show is incomplete if it only asks how much capability kOA can generate.
+
+It must also ask:
+
+> **Who receives the capability, authority, optionality, returns, and leverage created by the system?**
+
+Power Dynamics calls the deliberate answer **power routing**.
+
+```text
+Generate
+→ compose
+→ compound
+→ identify new leverage
+→ route it deliberately
+→ share capability
+→ bind authority
+→ preserve counterpower
+→ keep alternatives viable
+```
+
+Examples include:
+
+- **ethical fiction as self-binding** — the symbolic channel publishes vigilance against monopoly and domination, recognition of contributors, self-mockery, revision, and non-dogmatic transmission;
+- **protocolization** — founder knowledge becomes explicit specifications, documentation, and independently reproducible systems;
+- **Koali ownership decoupling** — credibility infrastructure is intended to be duplicable, shareable, branchable, and capable of plural distributions rather than terminal personal ownership;
+- **advice without sovereignty** — expertise is routed into advisory readings rather than automatic political supremacy;
+- **portable epistemic capability** — provenance, lineage, reader policies, and competing Kristals reduce dependence on one owner of truth;
+- **self-hosting and federation** — central infrastructure becomes local operational autonomy;
+- **democratic allocation** — capital funds common action without automatically buying extra political standing;
+- **branch mobility** — incumbency can be challenged by viable alternatives.
+
+> **A system can create immense puissance while deliberately refusing to own all of the consequences of that puissance.**
+
+See [Power Routing & Sharing](Power-Routing-and-Sharing).
+
 
 ## Why this creates a power problem
 
