@@ -1,0 +1,24 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Power Return
+type: object
+required:
+- action
+- returned_assets
+properties:
+  action:
+    type: string
+  input_resources:
+    type: array
+  immediate_effects:
+    type: array
+  returned_assets:
+    type: array
+  return_recipients:
+    type: array
+  reinvestment_paths:
+    type: array
+  concentration_effects:
+    type: array
+  compounding_effects:
+    type: array
+additionalProperties: true

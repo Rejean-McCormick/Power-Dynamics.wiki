@@ -1,3 +1,23 @@
+---
+maturity: "CURRENT-CORE"
+claim_type: "ANALYTICAL-RECONSTRUCTION"
+scope: "GENERAL"
+version: "6.0"
+title: "Canonical Glossary"
+source_basis:
+  - S01
+  - S02
+  - S10
+  - S13
+  - S15
+  - S16
+  - S18
+  - S21
+  - S22
+  - S25
+  - S26
+  - S28
+---
 # Canonical Glossary
 
 This glossary is normative for repository terminology. It keeps the **kOA Power Show** expressive without allowing broad language such as “powerful” to collapse distinct analytical states. When a term is used differently in a source document, preserve the source meaning and explicitly distinguish it from the repository definition.
@@ -49,6 +69,12 @@ The repository deliberately keeps **puissance** in French even inside English pr
 **Capability surface** — a function or interface through which a system increases what actors can effectively do. A capability surface can later become a power surface if control over it changes other actors’ effective possibilities.
 
 **Power surface** — a function, interface, registry, role, default, gate, workflow, standard, or infrastructure boundary through which control can shape other actors’ access, standing, visibility, allocation, timing, interpretation, or ability to act.
+
+**Power surface map** — cross-domain inventory of the capability surfaces, relational power surfaces, controllers, conversion paths, counterpowers, and routing mechanisms of a system.
+
+**Cross-domain power conversion** — transformation through which a resource, capability, or relational advantage in one domain becomes leverage in another domain.
+
+**Conversion path** — explicit sequence connecting a source domain to a destination domain through a mechanism such as funding, ranking, certification, standardization, ownership, or dependency.
 
 **Capability-to-power transition** — the point at which successful puissance becomes relationally consequential for other actors. This transition is central to the repository: the same function can be empowering as capability and politically consequential as a controlled gate.
 
@@ -238,17 +264,31 @@ The repository deliberately keeps **puissance** in French even inside English pr
 
 **Mnemonic power** — relational power created when control of collective memory shapes future interpretation, precedent, options, or institutional learning.
 
+## Political and constitutional terms
+
+**Political puissance** — effective ability to participate in, shape, organize, or carry collective judgment, agenda formation, decision, amendment, representation, or public action.
+
+**Political power** — relational power to shape political standing, agenda, mandates, decision rights, representation, legitimacy, veto, amendment, or binding collective outcomes.
+
+**Constitutional power** — power to define, amend, interpret, or enforce the rules by which other powers are authorized, limited, contested, or transferred.
+
+**Decision power** — relational power to determine or materially condition which collective option becomes binding or operative.
+
 ## Economic, monetary, and allocation terms
 
 **Economic resource** — money, property, goods, productive assets, contractual rights, or other material means.
 
 **Economic puissance** — effective ability to mobilize economic resources for action.
 
+**Economic power** — relational power created when control or mobilization of scarce economic resources materially changes others’ access, bargaining position, dependency, allocation, or effective options.
+
 **Liquidity** — ease and speed with which an asset can be converted into usable resources without excessive loss.
 
 **Liquidity puissance** — effective ability to make resources rapidly usable.
 
 **Allocation power** — relational power to determine which people, projects, institutions, or goals receive resources.
+
+**Monetary puissance** — effective ability to create, access, move, settle, convert, intermediate, or finance value through monetary and credit infrastructure.
 
 **Monetary power** — relational power associated with control over units, rails, issuance, settlement, reserves, access, or conditions of exchange.
 
@@ -406,29 +446,25 @@ Earlier drafts used several useful but broader expressions. They remain meaningf
 
 **Architecture is governance before governance is written** — schemas, defaults, registries, identity systems, workflows, interfaces, and deployment topology already assign and constrain possibilities before formal policy text is applied.
 
-> **Canonical repo source:** `GLOSSARY.md`
-
----
-
-← [Capability Show Profile](Capability-Show-Profile) · [Home](Home)
-
 
 ## Power routing and sharing
 
 **Power routing** — explicit design of where generated capability, authority, returns, optionality, visibility, and interpretive leverage are allowed to accumulate.
 
-**Power redirection** — deliberate change in the default destination or conversion path of leverage.
+**Power redirection** — deliberate change in the default destination or conversion path of leverage, such as expertise → advice rather than sovereignty or infrastructure → local autonomy rather than operator dependency.
 
-**Power sharing** — conditions under which multiple actors can effectively use a capability or participate in a right without requiring exclusive ownership by one actor.
+**Power sharing** — creation of conditions under which multiple actors can effectively use a capability or participate in a right without requiring exclusive ownership by one actor.
 
-**Power devolution** — durable transfer of effective control from a central locus toward local or plural loci.
+**Power devolution** — durable transfer of effective control from a central locus toward local, plural, or lower-level loci.
 
 **Self-binding** — public, procedural, contractual, or technical constraints adopted by an actor or institution that make later exercises of power more legible, contestable, or limited.
 
-**Narrative self-binding** — use of the same narrative channel that creates symbolic influence to publish ethical limits and anti-capture principles.
+**Narrative self-binding** — use of the same narrative or symbolic channel that creates attention and affiliation to publish ethical limits, anti-domination principles, attribution rules, revision norms, or other constraints on symbolic power.
 
-**Protocolization** — conversion of tacit or founder-centric capability into explicit specifications, schemas, artifacts, tests, and reproducible behavior that others can implement independently.
+**Protocolization** — conversion of tacit or founder-centric capability into explicit contracts, schemas, specifications, artifacts, tests, and reproducible behavior that others can implement independently.
 
 **Ownership decoupling** — separation of a useful function from exclusive ownership of the implementation, brand, registry, or operator that first instantiated it.
 
-**Capability commons** — reusable capability that multiple actors can access, reproduce, improve, or instantiate without one terminal owner of the function.
+**Capability commons** — a body of reusable capability that multiple actors can access, reproduce, improve, or instantiate without requiring one terminal owner of the function.
+
+**Architect-confirmed design** — a current design intention confirmed in the working process but not yet supported by a canonical source document or direct implementation evidence. It must be labeled separately from source-derived or deployed claims.
