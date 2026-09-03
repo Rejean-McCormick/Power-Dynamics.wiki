@@ -1,0 +1,116 @@
+# Power Dynamics
+
+[[Home]]
+[[Getting Started]]
+[[Glossary]]
+[[FAQ]]
+[[Repository Map]]
+
+## Foundations
+- [[Field Definition|Field-Definition]]
+- [[Core Ontology|Core-Ontology]]
+- [[Effective Possibility|Effective-Possibility]]
+- [[Three Axis Model|Three-Axis-Model]]
+- [[Power Ecology|Power-Ecology]]
+- [[Pre Political Power|Pre-Political-Power]]
+- [[Stock Capacity Flow and Return|Stock-Capacity-Flow-and-Return]]
+- [[Imperfection and Plurality|Imperfection-and-Plurality]]
+- [[Constitutional Thesis|Constitutional-Thesis]]
+- [[Resources and Stocks|Resources-and-Stocks]]
+- [[Forms of Puissance|Forms-of-Puissance]]
+- [[Power Relations|Power-Relations]]
+- [[Power Domains|Power-Domains]]
+
+## Dynamics
+- [[Dynamics|Dynamics]]
+- [[Formation|Formation]]
+- [[Mobilization|Mobilization]]
+- [[Composition and Generated Puissance|Composition-and-Generated-Puissance]]
+- [[Conversion and Firewalls|Conversion-and-Firewalls]]
+- [[Returns Reinvestment and Compounding|Returns-Reinvestment-and-Compounding]]
+- [[Concentration Stacking and Capture|Concentration-Stacking-and-Capture]]
+- [[Counterpower Contestation and Exit|Counterpower-Contestation-and-Exit]]
+- [[Diversification and Evolution|Diversification-and-Evolution]]
+- [[Decay Dissipation and Loss|Decay-Dissipation-and-Loss]]
+- [[Transfer Succession and Inheritance|Transfer-Succession-and-Inheritance]]
+- [[Externalities and Scale|Externalities-and-Scale]]
+
+## Constitution
+- [[Power Constitution|Power-Constitution]]
+- [[Non Domination and Terminality|Non-Domination-and-Terminality]]
+- [[Authority Architecture|Authority-Architecture]]
+- [[Power Conversion Firewalls|Power-Conversion-Firewalls]]
+- [[Counterpowers and Legibility|Counterpowers-and-Legibility]]
+- [[Revocability Exit and Portability|Revocability-Exit-and-Portability]]
+- [[Federation and Subsidiarity|Federation-and-Subsidiarity]]
+- [[Branch Evolution Constitution|Branch-Evolution-Constitution]]
+- [[Founder Decentering|Founder-Decentering]]
+
+## Branch Ecology
+- [[Branch Ecology|Branch-Ecology]]
+- [[Branch Mobility|Branch-Mobility]]
+- [[Complementarity and Anti Dogma|Complementarity-and-Anti-Dogma]]
+- [[Improvement Support and Dominance|Improvement-Support-and-Dominance]]
+- [[Lineage and Competing Kristals|Lineage-and-Competing-Kristals]]
+- [[Recombination and Replacement|Recombination-and-Replacement]]
+
+## kOA
+- [[kOA as a Power Ecology|kOA-as-a-Power-Ecology]]
+- [[kOA System Map|kOA-System-Map]]
+- [[Know Choose Act Remember|Know-Choose-Act-Remember]]
+- [[SemantiK and SenTient|SemantiK-and-SenTient]]
+- [[Kristal|Kristal]]
+- [[Konnaxion|Konnaxion]]
+- [[Koali and EkoH|Koali-and-EkoH]]
+- [[SmartVote|SmartVote]]
+- [[Orgo|Orgo]]
+- [[Capsules and Federation|Capsules-and-Federation]]
+- [[AI and Cognitive Puissance|AI-and-Cognitive-Puissance]]
+- [[Multilingualism|Multilingualism]]
+- [[Brand Narrative and Affiliation|Brand-Narrative-and-Affiliation]]
+- [[Founder Power|Founder-Power]]
+- [[kOA Returns and Compounding|kOA-Returns-and-Compounding]]
+
+## Assessment
+- [[Power Analysis Method|Power-Analysis-Method]]
+- [[System Power Profile|System-Power-Profile]]
+- [[Power Balance Sheet|Power-Balance-Sheet]]
+- [[Branch Comparison|Branch-Comparison]]
+- [[Constitutional Tests|Constitutional-Tests]]
+- [[Dependency and Exit Audit|Dependency-and-Exit-Audit]]
+- [[Flow Conversion and Capture Audit|Flow-Conversion-and-Capture-Audit]]
+- [[Temporal Evolution|Temporal-Evolution]]
+
+## Cases
+- [[Case Studies|Case-Studies]]
+- [[Unpublished Corpus as Epistemic Reservoir|Unpublished-Corpus-as-Epistemic-Reservoir]]
+- [[Media and State|Media-and-State]]
+- [[Desjardins Power Stacking|Desjardins-Power-Stacking]]
+- [[KingCoin Legacy Stress Test|KingCoin-Legacy-Stress-Test]]
+- [[Zero Skim Philanthropy|Zero-Skim-Philanthropy]]
+- [[SmartVote Discoverability|SmartVote-Discoverability]]
+- [[Recognition Loop|Recognition-Loop]]
+- [[Competing Kristals Case|Competing-Kristals-Case]]
+- [[Bootstrap kOA|Bootstrap-kOA]]
+- [[Brand Merchandise and Affiliation Case|Brand-Merchandise-and-Affiliation-Case]]
+- [[Founder Identity and Optionality|Founder-Identity-and-Optionality]]
+- [[AI Hidden Sovereignty|AI-Hidden-Sovereignty]]
+
+## History & Research
+- [[Genealogy of the Power Model|Genealogy-of-the-Power-Model]]
+- [[Dependency to Empowerment|Dependency-to-Empowerment]]
+- [[Central Correction to Non Domination|Central-Correction-to-Non-Domination]]
+- [[Founder to Protocol|Founder-to-Protocol]]
+- [[Research Layer|Research-Layer]]
+- [[Disciplinary Map|Disciplinary-Map]]
+- [[Literature Roadmap|Literature-Roadmap]]
+
+## Sources
+- [[Sources and Provenance|Sources-and-Provenance]]
+- [[Corpus Map|Corpus-Map]]
+- [[Epistemic Rules|Epistemic-Rules]]
+- [[Source Status|Source-Status]]
+- [[Technical Evidence Map|Technical-Evidence-Map]]
+
+## Meta
+- [[Limitations and Open Questions]]
