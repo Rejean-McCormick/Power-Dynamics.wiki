@@ -1,23 +1,3 @@
----
-maturity: "CURRENT-CORE"
-claim_type: "ANALYTICAL-RECONSTRUCTION"
-scope: "GENERAL"
-version: "6.0"
-title: "Principles"
-source_basis:
-  - S01
-  - S02
-  - S13
-  - S14
-  - S15
-  - S16
-  - S17
-  - S18
-  - S21
-  - S22
-  - S25
-  - S28
----
 # Principles
 
 Power Dynamics begins from an affirmative premise: **people and collectives should be able to become dramatically more capable**. The constitutional problem is how to preserve that capability without allowing successful functions to harden into arbitrary, cross-domain, or terminal sovereignty.
@@ -134,3 +114,8 @@ Power Dynamics begins from an affirmative premise: **people and collectives shou
 78. **Brand stewardship and protocol governance are distinct.** 
 79. **The system should remain capable of learning from its own alternatives.** 
 
+
+
+---
+
+[Home](Home) · [Power Constitution](Power-Constitution) · [Glossary](Glossary)

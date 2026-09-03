@@ -1,24 +1,3 @@
----
-maturity: "CURRENT-CORE"
-claim_type: "ANALYTICAL-RECONSTRUCTION"
-scope: "kOA"
-version: "6.0"
-title: "The kOA Power Surface"
-source_basis:
-  - S02
-  - S10
-  - S13
-  - S14
-  - S15
-  - S16
-  - S17
-  - S18
-  - S21
-  - S22
-  - S25
-  - S26
-  - S28
----
 # The kOA Power Surface
 
 A **power surface** is any function, interface, role, registry, workflow, standard, narrative, resource rail, or infrastructural boundary through which control can materially alter effective possibility.
@@ -149,8 +128,13 @@ The desired architecture is not flatness. It is a **governable ecology of strong
 
 ## Continue
 
-- [`showcase/12-cross-domain-power-surface.md`](showcase/12-cross-domain-power-surface.md)
-- [`showcase/13-political-economic-monetary-power.md`](showcase/13-political-economic-monetary-power.md)
-- [`framework/10-cross-domain-power-conversion.md`](framework/10-cross-domain-power-conversion.md)
-- [`POWER-ROUTING.md`](POWER-ROUTING.md)
-- [`domains/README.md`](domains/README.md)
+- [Power Surface](Power-Surface)
+- [Political, Economic & Monetary Power](Political-Economic-and-Monetary-Power)
+- [Cross-Domain Power Conversion](Cross-Domain-Power-Conversion)
+- [Power Routing & Sharing](Power-Routing-and-Sharing)
+- [Power Domains](Power-Domains)
+
+
+---
+
+[Home](Home) · [Power Domains](Power-Domains) · [Power Surface Audit](Power-Surface-Audit)

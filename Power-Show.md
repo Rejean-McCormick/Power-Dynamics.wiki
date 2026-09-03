@@ -1,23 +1,3 @@
----
-maturity: "CURRENT-CORE"
-claim_type: "ANALYTICAL-RECONSTRUCTION"
-scope: "kOA"
-version: "6.0"
-title: "The kOA Power Show"
-source_basis:
-  - S02
-  - S10
-  - S13
-  - S14
-  - S15
-  - S16
-  - S17
-  - S18
-  - S21
-  - S22
-  - S25
-  - S26
----
 # The kOA Power Show
 
 The first purpose of this repository is simple:
@@ -53,7 +33,7 @@ kOA can generate or amplify:
 - mnemonic and temporal puissance;
 - federation, exit, substitution, fork, and evolutionary puissance.
 
-See [`POWER-SURFACE.md`](POWER-SURFACE.md).
+See [Power Surface](Power-Surface).
 
 ## 2. Composition — the whole can exceed the sum
 
@@ -141,7 +121,7 @@ Conversion is one reason kOA can become extremely powerful. It is also one reaso
 
 > **Functional Control → Cross-Domain Power**
 
-See [`framework/10-cross-domain-power-conversion.md`](framework/10-cross-domain-power-conversion.md).
+See [Cross-Domain Power Conversion](Cross-Domain-Power-Conversion).
 
 ## 7. Political power — before, during, and after the vote
 
@@ -262,3 +242,8 @@ Therefore:
 In compressed form:
 
 > **Strong distributed puissance. Weak sovereignty.**
+
+
+---
+
+[Home](Home) · [Power Surface](Power-Surface) · [Power Routing & Sharing](Power-Routing-and-Sharing)

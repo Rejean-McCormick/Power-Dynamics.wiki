@@ -1,0 +1,170 @@
+# Power Dynamics
+
+**The kOA Power Show — mapped as a cross-domain power surface.**
+
+Power Dynamics starts from an affirmative question:
+
+> **How much effective capability can kOA generate for people, groups, organizations, institutions, and federations?**
+
+Then it asks the constitutional question:
+
+> **When those capabilities become socially consequential, where does the resulting power go?**
+
+## Why is kOA immensely powerful?
+
+> **Because kOA connects almost the entire lifecycle by which distributed resources become collective agency, reusable assets, and greater future capability.**
+
+The v6 shorthand is:
+
+> **Breadth × Composition × Closure × Memory × Compounding × Replication × Routing**
+
+```text
+People + knowledge + AI + networks + credibility + money + tools
+                         ↓
+                STRUCTURE + CONNECT
+                         ↓
+Meaning → Knowledge → Discovery → Credibility → Judgment
+                         ↓
+              Decision → Allocation
+                         ↓
+            Coordination → Execution
+                         ↓
+            Results → Memory → Returns
+                         ↓
+                  Reinvestment
+                         ↓
+            Greater future puissance
+                         ↓
+             Replication / federation
+                         ↓
+        Sharing / contestation / evolution
+```
+
+The core loop remains:
+
+> **Know → Choose → Act → Remember → Know better**
+
+A collective that can close that loop does not merely solve one problem. It can become more capable **because it has acted before**.
+
+## The major evolution in v6: see the whole power surface
+
+kOA can generate or amplify capability across many domains at once:
+
+| Surface | Examples of generated capability | Relational power that can emerge |
+|---|---|---|
+| Epistemic / semantic | validate, structure, compare, translate, preserve | canon, classification, framing, admissibility |
+| Cognitive / AI | reason, synthesize, model, translate | prioritization, hidden framing, dependency |
+| Information / attention | publish, discover, rank, amplify | visibility, agenda, moderation |
+| Credibility / reputation | make competence and contribution legible | standing, certification, opportunity |
+| Network / affiliation | connect, recruit, broker, mobilize | inclusion, exclusion, access |
+| Political / constitutional | deliberate, decide, authorize, amend | mandate, veto, legitimacy, decision |
+| Economic | mobilize money, assets, labor, infrastructure | bargaining, property, allocation |
+| Monetary | organize liquidity, payment, settlement, credit | issuance, rail, reserve, access |
+| Administrative / operational | assign, route, escalate, execute, close | timing, workload, approval, closure |
+| Technical / infrastructural | build, host, update, verify, reproduce | compatibility, standards, dependency |
+| Narrative / symbolic / brand | transmit, affiliate, mobilize, remember | framing, legitimacy-by-association, gatekeeping |
+| Mnemonic / temporal | preserve precedent, reasons, timing, lineage | memory, delay, succession |
+| Evolutionary / counterpower | contest, substitute, fork, recombine | incumbent displacement, branch mobility, exit |
+
+Read the [kOA Power Surface](Power-Surface).
+
+## Political, economic, and monetary power are distinct
+
+v6 makes this separation explicit:
+
+```text
+POLITICAL
+standing / agenda / mandate / legitimacy / decision rights
+
+ECONOMIC
+money / property / labor / assets / funding / allocation
+
+MONETARY
+issuance / payment rails / settlement / reserves / liquidity / credit
+```
+
+They interact strongly, but they are not interchangeable. The most consequential mechanisms are often **cross-domain conversions**:
+
+```text
+knowledge → credibility → visibility → agenda → political influence
+money → infrastructure → reach → attention → political leverage
+technical control → defaults → dependency → de facto governance
+brand → affiliation → revenue → infrastructure → greater capability
+```
+
+Read [Political, Economic & Monetary Power](Political-Economic-and-Monetary-Power) and [Cross-Domain Power Conversion](Cross-Domain-Power-Conversion).
+
+## The second major evolution: power routing
+
+The project does not only ask how to generate leverage. It asks where four things go:
+
+```text
+CAPABILITY → who can do more?
+AUTHORITY  → who can decide or control more?
+RETURNS    → who receives reusable value?
+OPTIONALITY→ who can refuse, leave, reproduce, fork, or wait?
+```
+
+Examples of deliberate routing include:
+
+- expertise → advice, not sovereignty;
+- money → funding, not more political standing;
+- ethical fiction → symbolic puissance plus explicit self-binding;
+- Koali → plural, duplicable distributions rather than terminal personal ownership;
+- Kristal → portable knowledge and competing representations;
+- infrastructure → self-hosting, federation, rollback, substitution;
+- dominant branches → branch mobility rather than final authority.
+
+Read [Power Routing, Sharing & Devolution](Power-Routing-and-Sharing).
+
+## The mature Power Show
+
+```text
+GENERATE immense puissance
+        ↓
+COMPOSE capabilities
+        ↓
+CLOSE the knowledge-to-action loop
+        ↓
+PRESERVE memory and returns
+        ↓
+COMPOUND future capability
+        ↓
+EXPOSE cross-domain conversions
+        ↓
+ROUTE capability / authority / returns / optionality
+        ↓
+BLOCK automatic sovereignty conversion
+        ↓
+VERIFY / CONTEST / SUBSTITUTE / EXIT / FORK
+        ↓
+EVOLVE
+```
+
+> **Strong distributed puissance. Weak sovereignty.**
+
+## Reading paths
+
+**Fastest explanation:** [Why kOA Is Immensely Powerful](Why-kOA-Is-Immensely-Powerful) → [Power Surface](Power-Surface) → [Power Show](Power-Show).
+
+**Cross-domain power:** [Power Domains](Power-Domains) → [Political, Economic & Monetary Power](Political-Economic-and-Monetary-Power) → [Cross-Domain Power Conversion](Cross-Domain-Power-Conversion).
+
+**Governance:** [Power Routing & Sharing](Power-Routing-and-Sharing) → [Power Constitution](Power-Constitution) → [Conversion Firewalls](Power-Conversion-Firewalls) → [Counterpowers & Legibility](Counterpowers-and-Legibility).
+
+**kOA architecture:** [kOA System Map](kOA-System-Map) → [Component Power Matrix](Component-Power-Matrix) → [Know → Choose → Act → Remember](Know-Choose-Act-Remember).
+
+**Audit:** [Power Surface Audit](Power-Surface-Audit) → [Power Routing Audit](Power-Routing-Audit) → [Power Analysis Method](Power-Analysis-Method) → [Constitutional Tests](Constitutional-Tests).
+
+## Canonical vocabulary
+
+> **Resource / Asset → Potential → Capacity → Puissance → Power Relation → Effect → Return**
+
+`Puissance` is effective, mobilizable capacity. `Power` is relational: it appears when that puissance changes another actor's effective possibilities.
+
+See the [Glossary](Glossary).
+
+> **Canonical v6 repo sources:** `README.md`, `POWER-SHOW.md`, `POWER-SURFACE.md`, `POWER-ROUTING.md`, `PRINCIPLES.md`
+
+---
+
+[Getting Started](Getting-Started) →

@@ -1,23 +1,3 @@
----
-maturity: "CURRENT-CORE"
-claim_type: "ANALYTICAL-RECONSTRUCTION"
-scope: "GENERAL"
-version: "6.0"
-title: "Canonical Glossary"
-source_basis:
-  - S01
-  - S02
-  - S10
-  - S13
-  - S15
-  - S16
-  - S18
-  - S21
-  - S22
-  - S25
-  - S26
-  - S28
----
 # Canonical Glossary
 
 This glossary is normative for repository terminology. It keeps the **kOA Power Show** expressive without allowing broad language such as “powerful” to collapse distinct analytical states. When a term is used differently in a source document, preserve the source meaning and explicitly distinguish it from the repository definition.
@@ -468,3 +448,8 @@ Earlier drafts used several useful but broader expressions. They remain meaningf
 **Capability commons** — a body of reusable capability that multiple actors can access, reproduce, improve, or instantiate without requiring one terminal owner of the function.
 
 **Architect-confirmed design** — a current design intention confirmed in the working process but not yet supported by a canonical source document or direct implementation evidence. It must be labeled separately from source-derived or deployed claims.
+
+
+---
+
+[Home](Home) · [Power Surface](Power-Surface) · [Power Domains](Power-Domains)

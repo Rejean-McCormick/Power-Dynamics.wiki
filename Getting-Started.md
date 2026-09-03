@@ -1,0 +1,79 @@
+# Getting Started
+
+Power Dynamics v6 has a deliberate reading order:
+
+> **Why kOA is powerful → Power Surface → Composition → Compounding → Conversion → Routing → Constitution → Evolution → Audit**
+
+## 10-minute path
+
+1. [Why kOA Is Immensely Powerful](Why-kOA-Is-Immensely-Powerful)
+2. [Power Surface](Power-Surface)
+3. [Power Routing & Sharing](Power-Routing-and-Sharing)
+
+This gives the core thesis: kOA can create capability across many domains, connect those capabilities into recursive loops, and deliberately redirect important forms of leverage outward.
+
+## 30-minute Power Show path
+
+1. [Power Show](Power-Show)
+2. [Capability Spectrum](Capability-Spectrum)
+3. [Composition Engine](Composition-Engine)
+4. [Compounding Engine](Compounding-Engine)
+5. [Component Power Matrix](Component-Power-Matrix)
+6. [Political, Economic & Monetary Power](Political-Economic-and-Monetary-Power)
+7. [Power Routing & Sharing](Power-Routing-and-Sharing)
+
+## 45-minute theory path
+
+1. [Core Ontology](Core-Ontology)
+2. [Effective Possibility](Effective-Possibility)
+3. [Three-Axis Model](Three-Axis-Model)
+4. [Power Domains](Power-Domains)
+5. [Cross-Domain Power Conversion](Cross-Domain-Power-Conversion)
+6. [Dynamics](Dynamics)
+7. [Power Relations](Power-Relations)
+
+The ontological chain is:
+
+> **Resource → Potential → Capacity → Puissance → Power Relation → Effect → Return**
+
+## Governance path
+
+1. [Power Constitution](Power-Constitution)
+2. [Power Routing & Sharing](Power-Routing-and-Sharing)
+3. [Power Conversion Firewalls](Power-Conversion-Firewalls)
+4. [Counterpowers & Legibility](Counterpowers-and-Legibility)
+5. [Non-Domination & Terminality](Non-Domination-and-Terminality)
+6. [Exit, Portability & Federation](Exit-Portability-and-Federation)
+7. [Branch Ecology](Branch-Ecology)
+
+The constitutional shorthand is:
+
+> **Strong distributed puissance. Weak sovereignty.**
+
+## Political / economic / monetary path
+
+1. [Political, Economic & Monetary Power](Political-Economic-and-Monetary-Power)
+2. [Political & Constitutional Power](Political-and-Constitutional-Power)
+3. [Economic & Allocation Power](Economic-and-Allocation-Power)
+4. [Monetary, Credit & Liquidity Power](Monetary-Credit-and-Liquidity-Power)
+5. [Cross-Domain Power Conversion](Cross-Domain-Power-Conversion)
+6. [Zero-Skim Philanthropy](Zero-Skim-Philanthropy)
+7. [KingCoin Legacy Stress Test](KingCoin-Legacy-Stress-Test)
+
+## Audit path
+
+Start with [Power Surface Audit](Power-Surface-Audit). It asks, domain by domain:
+
+- what resources exist;
+- what capacity and puissance they create;
+- what relational power emerges;
+- who controls the surface;
+- where power converts;
+- who receives capability, authority, returns, and optionality;
+- whether verification, contestation, substitution, exit, and fork remain effective.
+
+Then continue to [Power Routing Audit](Power-Routing-Audit), [Power Balance Sheet](Power-Balance-Sheet), and [Constitutional Tests](Constitutional-Tests).
+
+---
+
+[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)
