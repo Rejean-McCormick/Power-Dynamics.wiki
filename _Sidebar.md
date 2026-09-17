@@ -1,4 +1,4 @@
-# Power Dynamics v6
+# Power Dynamics v6.2
 
 **Start**
 - [Home](Home)
@@ -90,6 +90,22 @@
 - [Corpus Map](Corpus-Map)
 - [Technical Evidence Map](Technical-Evidence-Map)
 - [Research & Literature](Research-and-Literature)
+
+**Academic Lineage**
+- [Overview](Academic-Lineage)
+- [Power & Dependence](Academic-Lineage-01-Power-Dependence-and-Domination)
+- [Polycentric Governance](Academic-Lineage-02-Polycentric-Governance-and-Institutions)
+- [Modularity & Standards](Academic-Lineage-03-Modularity-Standards-and-Path-Dependence)
+- [Exit, Fork & Peer Production](Academic-Lineage-04-Open-Source-Exit-Fork-and-Peer-Production)
+- [Network Power](Academic-Lineage-05-Network-Power-and-Social-Capital)
+- [Expertise & SmartVote](Academic-Lineage-06-Expertise-SmartVote-and-Collective-Judgment)
+- [Metrics & Gaming](Academic-Lineage-07-Metrics-Reputation-and-Gaming)
+- [Infrastructure & Code](Academic-Lineage-08-Classification-Infrastructure-and-Code)
+- [Epistemic Power](Academic-Lineage-09-Epistemic-Power-Provenance-and-Plurality)
+- [Systems & Cybernetics](Academic-Lineage-10-Systems-Cybernetics-and-Adaptation)
+- [Mobilization & Diffusion](Academic-Lineage-11-Collective-Action-Mobilization-and-Diffusion)
+- [Capabilities & Legibility](Academic-Lineage-12-Capabilities-Concerted-Power-and-Legibility)
+- [Bibliography](Academic-Lineage-Bibliography)
 
 **Reference**
 - [Glossary](Glossary)

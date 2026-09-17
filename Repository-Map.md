@@ -2,7 +2,7 @@
 
 The wiki is the **guided reading layer**. The main repository is the **canonical analytical layer**.
 
-## v6 reading hierarchy
+## v6.2 reading hierarchy
 
 > **Why kOA is powerful → Power Surface → Composition → Compounding → Conversion → Routing → Constitution → Evolution → Audit**
 
@@ -27,6 +27,7 @@ cases/              → examples and stress tests
 schemas/            → machine-readable analytical structures
 sources/            → corpus, provenance, maturity, evidence
 research/           → disciplinary and literature roadmap
+Academic-Lineage/   → external research crosswalks, constraints and bibliography
 GLOSSARY.md         → canonical terminology
 ```
 
@@ -41,6 +42,8 @@ GLOSSARY.md         → canonical terminology
 - [Power Routing & Sharing](Power-Routing-and-Sharing)
 - [Power Surface Audit](Power-Surface-Audit)
 - [Principles](Principles)
+- [Academic Lineage](Academic-Lineage)
+- [Academic Lineage Bibliography](Academic-Lineage-Bibliography)
 
 ## Wiki vs repo
 
@@ -48,7 +51,7 @@ Use the **wiki** to learn and navigate. Use the **repo** for canonical wording, 
 
 The wiki intentionally merges or reframes some short repo documents so one reader-facing concept has one destination. It does not replace the source files.
 
-> **Canonical v6 repo sources:** `TREE.md`, `README.md`, `POWER-SURFACE.md`
+> **Canonical v6.2 repo sources:** `TREE.md`, `README.md`, `POWER-SURFACE.md`
 
 ---
 

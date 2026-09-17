@@ -1,6 +1,6 @@
 # Getting Started
 
-Power Dynamics v6 has a deliberate reading order:
+Power Dynamics v6.2 has a deliberate reading order:
 
 > **Why kOA is powerful → Power Surface → Composition → Compounding → Conversion → Routing → Constitution → Evolution → Audit**
 
@@ -73,6 +73,20 @@ Start with [Power Surface Audit](Power-Surface-Audit). It asks, domain by domain
 - whether verification, contestation, substitution, exit, and fork remain effective.
 
 Then continue to [Power Routing Audit](Power-Routing-Audit), [Power Balance Sheet](Power-Balance-Sheet), and [Constitutional Tests](Constitutional-Tests).
+
+## Academic lineage path
+
+Use this path when you want to compare Power Dynamics with established research rather than read the framework only on its own terms:
+
+1. [Academic Lineage](Academic-Lineage)
+2. [Power, Dependence, Domination & Conversion](Academic-Lineage-01-Power-Dependence-and-Domination)
+3. [Polycentric Governance & Institutions](Academic-Lineage-02-Polycentric-Governance-and-Institutions)
+4. [Modularity, Standards & Path Dependence](Academic-Lineage-03-Modularity-Standards-and-Path-Dependence)
+5. [Expertise, SmartVote & Collective Judgment](Academic-Lineage-06-Expertise-SmartVote-and-Collective-Judgment)
+6. [Classification, Infrastructure & Code](Academic-Lineage-08-Classification-Infrastructure-and-Code)
+7. [Academic Lineage Bibliography](Academic-Lineage-Bibliography)
+
+The rule for this section is strict: **convergence is not endorsement, and a supporting literature does not validate a specific implementation.**
 
 ---
 

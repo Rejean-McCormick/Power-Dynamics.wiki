@@ -1,4 +1,4 @@
-# GitHub Wiki Setup — v6
+# GitHub Wiki Setup — v6.2
 
 This directory is ready to be used as the separate Git repository behind the `Power-Dynamics` GitHub Wiki.
 
@@ -32,8 +32,13 @@ Do not link rendered navigation to `Power-Surface.md`, and do not use `raw.githu
 
 The main Power Dynamics repository remains canonical. The wiki is the reader-facing synthesis layer. Update canonical definitions in the repo first, then propagate them here.
 
-## v6 front door
+## v6.2 front door
 
 The recommended public entry sequence is:
 
 > **Why kOA Is Immensely Powerful → Power Surface → Power Show → Power Routing → Constitution**
+
+
+## v6.2 academic layer
+
+The wiki includes a reader-facing [Academic Lineage](Academic-Lineage) synchronized from the canonical repo `Academic-Lineage/` directory. Keep canonical research claims in the main repository first, then propagate changes here.

@@ -14,7 +14,7 @@ Then it asks the constitutional question:
 
 > **Because kOA connects almost the entire lifecycle by which distributed resources become collective agency, reusable assets, and greater future capability.**
 
-The v6 shorthand is:
+The v6.2 shorthand is:
 
 > **Breadth × Composition × Closure × Memory × Compounding × Replication × Routing**
 
@@ -155,6 +155,8 @@ EVOLVE
 
 **Audit:** [Power Surface Audit](Power-Surface-Audit) → [Power Routing Audit](Power-Routing-Audit) → [Power Analysis Method](Power-Analysis-Method) → [Constitutional Tests](Constitutional-Tests).
 
+**Academic context:** [Academic Lineage](Academic-Lineage) → [Expertise & SmartVote](Academic-Lineage-06-Expertise-SmartVote-and-Collective-Judgment) → [Bibliography](Academic-Lineage-Bibliography).
+
 ## Canonical vocabulary
 
 > **Resource / Asset → Potential → Capacity → Puissance → Power Relation → Effect → Return**
@@ -163,7 +165,7 @@ EVOLVE
 
 See the [Glossary](Glossary).
 
-> **Canonical v6 repo sources:** `README.md`, `POWER-SHOW.md`, `POWER-SURFACE.md`, `POWER-ROUTING.md`, `PRINCIPLES.md`
+> **Canonical v6.2 repo sources:** `README.md`, `POWER-SHOW.md`, `POWER-SURFACE.md`, `POWER-ROUTING.md`, `PRINCIPLES.md`
 
 ---
 
