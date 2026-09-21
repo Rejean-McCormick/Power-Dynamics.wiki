@@ -1,4 +1,4 @@
-# Power Dynamics v6.2
+# Power Dynamics v6.3
 
 **Start**
 - [Home](Home)
@@ -21,6 +21,7 @@
 - [Individual → Federation](From-Individual-to-Federation)
 - [Composition Engine](Composition-Engine)
 - [Compounding Engine](Compounding-Engine)
+- [Propagation Engine](Propagation-Engine)
 - [Conversion Chains](Conversion-Chains)
 - [Pre-Political Power](Pre-Political-Power)
 - [Component Power Matrix](Component-Power-Matrix)
@@ -71,6 +72,7 @@
 - [Capsules & Federation](Capsules-and-Federation)
 - [Brand, Founder & Optionality](Brand-Founder-and-Optionality)
 - [Returns & Compounding](kOA-Returns-and-Compounding)
+- [Propagation & Adoption](kOA-Propagation-and-Adoption)
 
 **Audit**
 - [Power Surface Audit](Power-Surface-Audit)

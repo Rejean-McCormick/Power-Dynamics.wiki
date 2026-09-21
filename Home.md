@@ -117,6 +117,21 @@ Examples of deliberate routing include:
 
 Read [Power Routing, Sharing & Devolution](Power-Routing-and-Sharing).
 
+
+## Propagation: when returns activate capability elsewhere
+
+Power Dynamics now distinguishes local compounding from propagation.
+
+```text
+compounding → past action makes the same system more capable
+propagation → a reusable return lowers the activation barrier elsewhere
+coupled propagation → several loops exchange returns
+```
+
+For kOA this includes evidence → credibility → access, revenue → development, training → operators, integration → wider capability, language support → new communities, and documentation → lower review cost.
+
+Read [Propagation Engine](Propagation-Engine) and [kOA Propagation & Adoption](kOA-Propagation-and-Adoption).
+
 ## The mature Power Show
 
 ```text
