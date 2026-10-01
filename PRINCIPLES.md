@@ -116,6 +116,43 @@ Power Dynamics begins from an affirmative premise: **people and collectives shou
 
 
 
+## Adversarial resilience
+
+80. **Founder fallibility is expected.** A durable system must survive both founder absence and founder error.
+81. **Counterpower should be rehearsable.** Formal opposition rights are weaker than practiced, socially legitimate opposition pathways.
+82. **Forkability does not imply epistemic equivalence.** Incompatible worldviews may coexist while evidence, provenance, contradiction, uncertainty, and lineage remain comparable.
+83. **Apparent multiplicity is not independent confirmation.** Source and credibility systems should distinguish surface count from causal independence where provenance permits.
+84. **A reference branch must remain a reference, not a monopoly on reality.** Stewardship can maintain coherence without eliminating the right to branch, contest, reinterpret, or simulate alternatives.
+
+## Propagate capability without propagating dependency
+
+- **Compounding and propagation are distinct.** A system can become more capable without making capability easier to activate elsewhere.
+- **Reusable returns should cross branch boundaries when doing so increases common capability without silently transferring unrelated authority.**
+- **Healthy propagation lowers activation barriers for other actors.** It should not merely increase dependence on a central operator.
+- **Cross-loop coupling must be legible.** If revenue, credibility, evidence, brand, tooling, or standards feed another domain, the conversion path should be inspectable.
+- **Positive feedback requires governors.** Growth in expertise, brand, money, integration, federation, AI output, or founder recognition must not automatically become terminal sovereignty.
+- **Founder absence is a capability test.** A mature system should continue to operate, reproduce, teach, contest, and evolve without requiring continuous founder intervention.
+- **Simulation and demonstration are not adoption evidence.** Worlds, scenarios, and cinematic tours must remain epistemically separate from real use.
+- **Contact is not endorsement.** Outreach may create future recognition, but `contacted ≠ read ≠ familiar ≠ supportive ≠ partner`.
+- **Multiplicity at the periphery; simplicity at the center.** Many cultural, technical, linguistic, or institutional entry paths should converge on the same inspectable architecture and evidence.
+- **The goal is not maximum acceleration.** The system should preserve the ability to pause, remain local, defer federation, fork, or operate at a sustainable pace.
+## Recognize and coordinate without totalizing people
+
+85. **Recognition is a power surface.** The ability to make capacity, contribution, or claims legible can alter access before production begins.
+86. **Credibility is contextual.** It should not silently become a universal ranking of persons.
+87. **Credibility ≠ truth ≠ ethics ≠ competence ≠ legitimacy ≠ sovereignty.**
+88. **Solvency is not moral worth.** Financial creditworthiness must not silently become a general identity judgment.
+89. **Recognition should expose evidence and policy identity.** A useful signal should be inspectable, contestable, correctable, and portable where feasible.
+90. **High-impact access should not depend on one universal score.** Different contexts require different evidence and legitimate decision authorities.
+91. **Coordination can create power over.** A router that improves matching can still become a hidden allocator if alternatives disappear.
+92. **Coordination should preserve willingness.** Availability and capability do not imply consent to participate.
+93. **Minimum disclosure is a power constraint.** Matching should reveal no more personal information than the task requires.
+94. **Created value, recognized value, monetized value, and captured value are distinct.**
+95. **Capability created in others is a first-class return.** Value does not need to be owned by the infrastructure operator to be real.
+96. **Measure capability gain with dependency gain.** A pilot is incomplete if it reports throughput without the new gatekeeping power it creates.
+
+
+
 ---
 
-[Home](Home) · [Power Constitution](Power-Constitution) · [Glossary](Glossary)
+[Home](Home) · [Power Constitution](Power-Constitution) · [Recognition & Coordination](Recognition-and-Coordination-Power) · [Glossary](Glossary)

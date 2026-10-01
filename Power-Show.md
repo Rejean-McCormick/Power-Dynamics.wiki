@@ -10,7 +10,7 @@ Then ask what happens when those capabilities become socially consequential.
 
 kOA is immensely powerful because it can connect **meaning, knowledge, AI, discovery, credibility, networks, deliberation, political choice, economic allocation, coordination, execution, memory, infrastructure, federation, and institutional evolution** inside a recursive loop. The result is not merely more information. It is the possibility of turning distributed resources into collective agency, preserving the returns of action, reinvesting them, reproducing the capability elsewhere, and routing important forms of leverage away from terminal ownership.
 
-> **Breadth × Composition × Closure × Memory × Compounding × Replication × Routing**
+> **Breadth × Composition × Closure × Memory × Compounding × Propagation × Replication × Routing**
 
 ## 1. Breadth — many forms of puissance
 
@@ -41,7 +41,7 @@ See [Power Surface](Power-Surface).
 SemantiK / SenTient  → meaning
 Kristal              → knowledge + provenance + memory
 Konnaxion            → discovery + network + circulation
-Koali / EkoH         → credibility legibility
+Koali / EkoH         → recognition + credibility legibility
 SmartVote            → comparative judgment + decision support
 Orgo                 → operational execution
 AI                    → cognitive amplification
@@ -106,6 +106,50 @@ Puissance
 Returns can include knowledge, code, tools, data, credibility, network, reputation, money, infrastructure, access, and optionality.
 
 This is the **compounding engine**.
+
+
+
+## 5A. Propagation — returns can activate capability elsewhere
+
+A system can compound internally without becoming easier for anyone else to reproduce or adopt. Propagation begins when reusable returns cross boundaries:
+
+```text
+revenue → development capacity
+pilot → evidence → credibility → institutional access
+training → operator → independent deployment
+documentation → lower review cost → external feedback
+integration → broader capability → new integration demand
+```
+
+When several such loops exchange returns, kOA can exhibit **coupled propagation**.
+
+Read [Propagation Engine](Propagation-Engine) and [kOA Propagation & Adoption](kOA-Propagation-and-Adoption).
+
+## 5B. Recognition and coordination — activate what already exists
+
+A large amount of capability can remain latent because people, evidence, knowledge, needs, and timing fail to connect. kOA can therefore create value not only by adding resources, but by reducing friction between existing resources.
+
+```text
+latent capacity
+→ evidence
+→ recognition
+→ discoverability
+→ access
+→ coordination
+→ action
+→ result
+→ memory
+→ future credibility
+```
+
+This adds two analytical objects:
+
+- **recognition wedge** — relevant capability is misrecognized or trapped behind proxy signals;
+- **coordination wedge** — useful capability exists but is not activated because matching fails.
+
+The same infrastructure can increase `power to` and `power with` while creating new `power over` if recognition or routing becomes unavoidable.
+
+Read [Recognition & Coordination](Recognition-and-Coordination-Power).
 
 ## 6. Cross-domain conversion — one capability unlocks another
 

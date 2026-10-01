@@ -15,6 +15,8 @@ source resource / puissance
 Examples:
 
 ```text
+capacity / contribution → evidence → recognition → credibility
+recognition → access / opportunity → action
 knowledge → evidence of competence → credibility
 credibility → ranking / endorsement → visibility
 visibility → audience → opportunity
@@ -80,6 +82,8 @@ Examples:
 - money → funding, not votes;
 - brand → attention, not truth;
 - credibility → discoverability, not unquestionable authority;
+- recognition → contextual access, not universal human ranking;
+- coordination → viable options, not hidden sovereign assignment;
 - infrastructure → capability, not ownership of users;
 - execution → mandate implementation, not mandate redefinition.
 

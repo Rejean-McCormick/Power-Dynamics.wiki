@@ -2,9 +2,9 @@
 
 The wiki is the **guided reading layer**. The main repository is the **canonical analytical layer**.
 
-## v6.2 reading hierarchy
+## v6.4 reading hierarchy
 
-> **Why kOA is powerful → Power Surface → Composition → Compounding → Conversion → Routing → Constitution → Evolution → Audit**
+> **Why kOA is powerful → Power Surface → Recognition / Coordination → Composition → Compounding → Propagation → Conversion → Routing → Constitution → Evolution → Audit**
 
 The v6 repository is organized conceptually around:
 
@@ -37,6 +37,8 @@ GLOSSARY.md         → canonical terminology
 - [Power Surface](Power-Surface)
 - [Political, Economic & Monetary Power](Political-Economic-and-Monetary-Power)
 - [Power Domains](Power-Domains)
+- [Recognition & Coordination Power](Recognition-and-Coordination-Power)
+- [Recognition & Coordination Audit](Recognition-Coordination-Audit)
 - [Cross-Domain Power Conversion](Cross-Domain-Power-Conversion)
 - [Power Conversion & Routing Map](Power-Conversion-and-Routing-Map)
 - [Power Routing & Sharing](Power-Routing-and-Sharing)
@@ -51,7 +53,7 @@ Use the **wiki** to learn and navigate. Use the **repo** for canonical wording, 
 
 The wiki intentionally merges or reframes some short repo documents so one reader-facing concept has one destination. It does not replace the source files.
 
-> **Canonical v6.2 repo sources:** `TREE.md`, `README.md`, `POWER-SURFACE.md`
+> **Canonical v6.4 repo sources:** `TREE.md`, `README.md`, `POWER-SURFACE.md`
 
 ---
 

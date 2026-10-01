@@ -1,4 +1,4 @@
-# Power Dynamics v6.3
+# Power Dynamics v6.4
 
 **Start**
 - [Home](Home)
@@ -13,6 +13,7 @@
 - [Political & Constitutional](Political-and-Constitutional-Power)
 - [Economic & Allocation](Economic-and-Allocation-Power)
 - [Monetary / Credit / Liquidity](Monetary-Credit-and-Liquidity-Power)
+- [Recognition & Coordination](Recognition-and-Coordination-Power)
 - [Cross-Domain Conversion](Cross-Domain-Power-Conversion)
 - [Conversion + Routing Map](Power-Conversion-and-Routing-Map)
 
@@ -77,6 +78,7 @@
 **Audit**
 - [Power Surface Audit](Power-Surface-Audit)
 - [Power Routing Audit](Power-Routing-Audit)
+- [Recognition & Coordination Audit](Recognition-Coordination-Audit)
 - [Capability Show Profile](Capability-Show-Profile)
 - [Power Analysis Method](Power-Analysis-Method)
 - [System Power Profile](System-Power-Profile)

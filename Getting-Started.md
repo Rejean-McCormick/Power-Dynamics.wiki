@@ -1,14 +1,15 @@
 # Getting Started
 
-Power Dynamics v6.2 has a deliberate reading order:
+Power Dynamics v6.4 has a deliberate reading order:
 
-> **Why kOA is powerful → Power Surface → Composition → Compounding → Conversion → Routing → Constitution → Evolution → Audit**
+> **Why kOA is powerful → Power Surface → Recognition / Coordination → Composition → Compounding → Propagation → Conversion → Routing → Constitution → Evolution → Audit**
 
 ## 10-minute path
 
 1. [Why kOA Is Immensely Powerful](Why-kOA-Is-Immensely-Powerful)
 2. [Power Surface](Power-Surface)
-3. [Power Routing & Sharing](Power-Routing-and-Sharing)
+3. [Recognition & Coordination](Recognition-and-Coordination-Power)
+4. [Power Routing & Sharing](Power-Routing-and-Sharing)
 
 This gives the core thesis: kOA can create capability across many domains, connect those capabilities into recursive loops, and deliberately redirect important forms of leverage outward.
 
@@ -16,11 +17,12 @@ This gives the core thesis: kOA can create capability across many domains, conne
 
 1. [Power Show](Power-Show)
 2. [Capability Spectrum](Capability-Spectrum)
-3. [Composition Engine](Composition-Engine)
-4. [Compounding Engine](Compounding-Engine)
-5. [Component Power Matrix](Component-Power-Matrix)
-6. [Political, Economic & Monetary Power](Political-Economic-and-Monetary-Power)
-7. [Power Routing & Sharing](Power-Routing-and-Sharing)
+3. [Recognition & Coordination](Recognition-and-Coordination-Power)
+4. [Composition Engine](Composition-Engine)
+5. [Compounding Engine](Compounding-Engine)
+6. [Component Power Matrix](Component-Power-Matrix)
+7. [Political, Economic & Monetary Power](Political-Economic-and-Monetary-Power)
+8. [Power Routing & Sharing](Power-Routing-and-Sharing)
 
 ## 45-minute theory path
 
@@ -28,9 +30,10 @@ This gives the core thesis: kOA can create capability across many domains, conne
 2. [Effective Possibility](Effective-Possibility)
 3. [Three-Axis Model](Three-Axis-Model)
 4. [Power Domains](Power-Domains)
-5. [Cross-Domain Power Conversion](Cross-Domain-Power-Conversion)
-6. [Dynamics](Dynamics)
-7. [Power Relations](Power-Relations)
+5. [Recognition & Coordination](Recognition-and-Coordination-Power)
+6. [Cross-Domain Power Conversion](Cross-Domain-Power-Conversion)
+7. [Dynamics](Dynamics)
+8. [Power Relations](Power-Relations)
 
 The ontological chain is:
 
@@ -56,9 +59,10 @@ The constitutional shorthand is:
 2. [Political & Constitutional Power](Political-and-Constitutional-Power)
 3. [Economic & Allocation Power](Economic-and-Allocation-Power)
 4. [Monetary, Credit & Liquidity Power](Monetary-Credit-and-Liquidity-Power)
-5. [Cross-Domain Power Conversion](Cross-Domain-Power-Conversion)
-6. [Zero-Skim Philanthropy](Zero-Skim-Philanthropy)
-7. [KingCoin Legacy Stress Test](KingCoin-Legacy-Stress-Test)
+5. [Recognition & Coordination](Recognition-and-Coordination-Power)
+6. [Cross-Domain Power Conversion](Cross-Domain-Power-Conversion)
+7. [Zero-Skim Philanthropy](Zero-Skim-Philanthropy)
+8. [KingCoin Legacy Stress Test](KingCoin-Legacy-Stress-Test)
 
 ## Audit path
 
@@ -72,7 +76,7 @@ Start with [Power Surface Audit](Power-Surface-Audit). It asks, domain by domain
 - who receives capability, authority, returns, and optionality;
 - whether verification, contestation, substitution, exit, and fork remain effective.
 
-Then continue to [Power Routing Audit](Power-Routing-Audit), [Power Balance Sheet](Power-Balance-Sheet), and [Constitutional Tests](Constitutional-Tests).
+Then continue to [Recognition & Coordination Audit](Recognition-Coordination-Audit), [Power Routing Audit](Power-Routing-Audit), [Power Balance Sheet](Power-Balance-Sheet), and [Constitutional Tests](Constitutional-Tests).
 
 ## Academic lineage path
 

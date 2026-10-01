@@ -2,16 +2,30 @@
 
 A healthy recognition loop:
 
-`Contribution → Evidence → Recognition → Opportunity → More Contribution`
+```text
+Contribution → Evidence → Recognition → Contextual Credibility → Opportunity → More Contribution → New Evidence
+```
 
 can become:
 
-`Recognition → Visibility → Opportunity → Recognition`
+```text
+Recognition → Visibility → Opportunity → More Visible Evidence → More Recognition
+```
 
-The second loop lets incumbency reproduce itself even when new evidence is weak. Branch mobility, portable evidence, domain-bounded credibility, time decay, and alternative discovery policies can counterbalance this dynamic.
+The second loop lets incumbency reproduce itself even when new evidence is weak. Prestige, affiliation, title, wealth, audience, or institutional brand can substitute for current relevance.
+
+The inverse loop can exclude unknown actors:
+
+```text
+low recognition → low access → few chances to demonstrate capability → thin evidence → low recognition
+```
+
+Countermeasures include portable evidence, domain-bounded credibility, time decay where relevant, provenance, correction, alternative discovery policies, direct competence demonstrations, and separation of popularity, credibility, ethics, competence, and legitimacy.
+
+The goal is not to erase reputation. It is to keep reputation from becoming a self-sealing permission system.
 
 > **Canonical repo source:** `cases/recognition-loop.md`
 
 ---
 
-[Home](Home) · [Power Show](Power-Show) · [Glossary](Glossary)
+[Recognition & Coordination](Recognition-and-Coordination-Power) · [Koali & EkoH](Koali-and-EkoH) · [Glossary](Glossary)

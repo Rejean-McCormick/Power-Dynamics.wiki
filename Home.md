@@ -14,9 +14,9 @@ Then it asks the constitutional question:
 
 > **Because kOA connects almost the entire lifecycle by which distributed resources become collective agency, reusable assets, and greater future capability.**
 
-The v6.2 shorthand is:
+The v6.4 shorthand is:
 
-> **Breadth × Composition × Closure × Memory × Compounding × Replication × Routing**
+> **Breadth × Composition × Closure × Memory × Compounding × Propagation × Replication × Routing**
 
 ```text
 People + knowledge + AI + networks + credibility + money + tools
@@ -55,7 +55,7 @@ kOA can generate or amplify capability across many domains at once:
 | Epistemic / semantic | validate, structure, compare, translate, preserve | canon, classification, framing, admissibility |
 | Cognitive / AI | reason, synthesize, model, translate | prioritization, hidden framing, dependency |
 | Information / attention | publish, discover, rank, amplify | visibility, agenda, moderation |
-| Credibility / reputation | make competence and contribution legible | standing, certification, opportunity |
+| Recognition / credibility | make competence and contribution legible and portable | standing, certification, admissibility, opportunity |
 | Network / affiliation | connect, recruit, broker, mobilize | inclusion, exclusion, access |
 | Political / constitutional | deliberate, decide, authorize, amend | mandate, veto, legitimacy, decision |
 | Economic | mobilize money, assets, labor, infrastructure | bargaining, property, allocation |
@@ -67,6 +67,30 @@ kOA can generate or amplify capability across many domains at once:
 | Evolutionary / counterpower | contest, substitute, fork, recombine | incumbent displacement, branch mobility, exit |
 
 Read the [kOA Power Surface](Power-Surface).
+
+
+## Recognition and coordination: power before production
+
+Version 6.4 adds an upstream layer:
+
+```text
+latent capacity
+→ evidence
+→ recognition
+→ access
+→ coordination
+→ action
+→ value
+```
+
+This makes two losses visible:
+
+- the **recognition wedge** — relevant capacity is misrecognized, over-filtered, or trapped behind proxy signals;
+- the **coordination wedge** — useful capability exists but is never activated because people, knowledge, timing, willingness, and resources fail to connect.
+
+These complement extraction analysis. A society can lose value because it is captured after creation **and** because useful capacity never reaches action.
+
+Read [Recognition and Coordination Power](Recognition-and-Coordination-Power).
 
 ## Political, economic, and monetary power are distinct
 
@@ -180,7 +204,7 @@ EVOLVE
 
 See the [Glossary](Glossary).
 
-> **Canonical v6.2 repo sources:** `README.md`, `POWER-SHOW.md`, `POWER-SURFACE.md`, `POWER-ROUTING.md`, `PRINCIPLES.md`
+> **Canonical v6.4 repo sources:** `README.md`, `POWER-SHOW.md`, `POWER-SURFACE.md`, `POWER-ROUTING.md`, `PRINCIPLES.md`
 
 ---
 

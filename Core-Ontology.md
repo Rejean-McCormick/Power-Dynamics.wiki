@@ -24,6 +24,23 @@ This is not a claim that every real process is linear. It is a conceptual separa
 
 The ontology does not make relational power morally negative. Power may enable, coordinate, recognize, protect, allocate, constrain, or dominate.
 
+## Recognition and coordination as conversion layers
+
+```text
+capacity / contribution
+→ evidence
+→ recognition
+→ access
+→ coordination
+→ action / effect
+```
+
+Recognition does not create the underlying competence. It changes whether that competence becomes socially legible and actionable. Coordination changes whether distributed resources can compose into usable puissance.
+
+Power analysis should also separate:
+
+`value created ≠ value recognized ≠ value monetized ≠ value captured`
+
 > **Canonical repo source:** `framework/01-core-ontology.md`
 
 ---

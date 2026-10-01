@@ -10,7 +10,7 @@ This axis asks **what state the phenomenon is in**.
 
 ## Axis 2 — Dynamic
 
-Formation, mobilization, composition, conversion, return, reinvestment, compounding, concentration, stacking, capture, counterpower, diversification, evolution, decay, transfer, succession, externalities, scale, routing, sharing, and devolution.
+Formation, mobilization, recognition, matching / coordination, composition, conversion, return, reinvestment, compounding, concentration, stacking, capture, counterpower, diversification, evolution, decay, transfer, succession, externalities, scale, routing, sharing, and devolution.
 
 This axis asks **what is happening to it over time**.
 
@@ -23,7 +23,7 @@ v6 makes the domain axis explicit rather than leaving it as a loose list:
 - monetary / credit / liquidity;
 - epistemic / semantic;
 - information / attention / media;
-- credibility / reputation;
+- recognition / credibility / reputation;
 - network / affiliation;
 - administrative / operational;
 - technical / infrastructural;

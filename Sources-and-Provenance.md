@@ -7,7 +7,7 @@ Power Dynamics separates where a claim came from, how mature it is, and what kin
 
 The supplied corpus is the repository's primary evidence base.
 
-Source IDs are stable references to the 28 supplied files. They identify provenance, not endorsement or current status.
+Source IDs are stable provenance references. S01–S28 identify the supplied corpus; S29–S30 record architect-confirmed design notes created during repository development. They identify provenance, not endorsement or current status.
 
 The repo distinguishes:
 
@@ -48,7 +48,7 @@ See [Corpus Map](Corpus-Map) for per-source classification.
 
 ## Architect-confirmed design
 
-Some current design intentions are explicitly confirmed during repository development but are not yet represented by a canonical specification in the supplied corpus. The repo labels these `USER-CONFIRMED-DESIGN` rather than silently presenting them as source-derived or implemented facts. Koali ownership decoupling is currently in this category.
+Some current design intentions are explicitly confirmed during repository development but are not yet represented by a canonical specification in the supplied corpus. The repo labels these `USER-CONFIRMED-DESIGN` rather than silently presenting them as source-derived or implemented facts. Koali ownership decoupling and the recognition / coordination design notes are currently in this category.
 
 
 ## v6 maturity notes

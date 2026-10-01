@@ -1,6 +1,6 @@
 # Corpus Map
 
-The corpus map gives stable S01–S28 identifiers to the unpublished and published materials that informed the repository, without implying that every source has equal maturity or doctrinal status.
+The corpus map gives stable S01–S30 identifiers to the unpublished and published materials that informed the repository, without implying that every source has equal maturity or doctrinal status.
 
 The repository uses stable source IDs. Source IDs identify provenance; they do not imply endorsement or current status.
 
@@ -34,6 +34,8 @@ The repository uses stable source IDs. Source IDs identify provenance; they do n
 | S26 | `Analyse Stratégique et Socio-Technique _ La Mutation de la Vérité et le Capital Épistémique(20260902-205251).md` | ANALYTICAL-RECONSTRUCTION | Epistemic capital, compounding collective capacity, EkoH and SmartVote. |
 | S27 | `A Technosocial Architecture for Knowledge-to-Action.docx(20260902-205258).md` | CURRENT-ANALYTICAL | Integrated knowledge-to-action architecture, open knowledge, validation, collaboration and governance. |
 | S28 | `FINAL Domain-Bounded Collective Intelligence_ Merit, Safety, and Scale(5).md` | CURRENT-EXPERIMENTAL | Domain-bounded expertise weighting, evidence, time decay, ethics multipliers, audit and human oversight. |
+| S29 | `sources/propagation-design-notes.md` | CURRENT-DESIGN-NOTES | Architect-confirmed propagation mechanisms: cross-branch returns, Worlds, demonstrations, machine-readable documentation, multilingual scale, movement self-use, and founder optionality. |
+| S30 | `sources/recognition-coordination-value-notes.md` | CURRENT-DESIGN-NOTES | Architect-confirmed recognition / credibility / credit bridge, coordination friction, EkoH contextuality, plural value surfaces, capability-created-in-others, and proposed recognition / coordination wedges. |
 
 > **Canonical repo source:** `sources/corpus-map.md`
 

@@ -17,7 +17,7 @@ They can convert into one another, but they involve different resources, mechani
 | Monetary / credit / liquidity | Who controls exchange rails, issuance, settlement, reserves, liquidity, or credit conditions? | [Monetary, Credit & Liquidity](Monetary-Credit-and-Liquidity-Power) |
 | Epistemic / semantic | Who can shape what is knowable, valid, categorized, translated, or admissible? | [Epistemic & Semantic](Epistemic-and-Semantic-Power) |
 | Information / attention / media | Who can make things visible, discoverable, amplified, ranked, or ignored? | [Information, Attention & Media](Information-Attention-and-Media-Power) |
-| Credibility / reputation | Who can shape standing, trust signals, certification, or opportunity? | [Credibility & Reputation](Credibility-and-Reputation-Power) |
+| Recognition / credibility / reputation | Who can shape standing, trust signals, certification, admissibility, or opportunity? | [Credibility & Reputation](Credibility-and-Reputation-Power) |
 | Network / affiliation | Who can broker access, recruit, include, exclude, connect, or mobilize relationships? | [Network & Affiliation](Network-and-Affiliation-Power) |
 | Administrative / operational | Who can route, assign, delay, approve, escalate, execute, or close? | [Administrative & Operational](Administrative-and-Operational-Power) |
 | Technical / infrastructural | Who can build, update, host, sign, standardize, interoperate, or withdraw infrastructure? | [Technical & Infrastructural](Technical-and-Infrastructural-Power) |
@@ -40,8 +40,9 @@ A media organization may dominate attention while a state dominates legal enforc
 The most important questions often concern transitions:
 
 ```text
+capacity → evidence → recognition
 knowledge → credibility
-credibility → visibility
+credibility → access / visibility
 visibility → agenda
 money → infrastructure
 infrastructure → dependency
@@ -49,7 +50,7 @@ brand → affiliation
 administration → de facto policy
 ```
 
-See [Cross-Domain Power Conversion](Cross-Domain-Power-Conversion) and the [Power Surface](Power-Surface).
+See [Recognition & Coordination](Recognition-and-Coordination-Power), [Cross-Domain Power Conversion](Cross-Domain-Power-Conversion), and the [Power Surface](Power-Surface).
 
 > **Canonical v6 repo sources:** `domains/README.md`, `POWER-SURFACE.md`, `README.md`
 

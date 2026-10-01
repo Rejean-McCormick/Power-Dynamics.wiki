@@ -4,7 +4,7 @@ The Power Show describes **what kOA can generate**. Dynamics describes **what ha
 
 The v6 dynamic sequence is:
 
-> **Formation → Mobilization → Composition → Conversion → Returns / Compounding → Concentration / Capture → Counterpower → Diversification / Evolution → Decay → Transfer → Externalities / Scale → Routing / Sharing / Devolution**
+> **Formation → Mobilization → Recognition / Coordination → Composition → Conversion → Returns / Compounding → Concentration / Capture → Counterpower → Diversification / Evolution → Decay → Transfer → Externalities / Scale → Routing / Sharing / Devolution**
 
 The sequence is recursive rather than linear.
 
@@ -15,6 +15,13 @@ Resources become potential, organized capacity, and effectively mobilizable puis
 Retained resources or existing puissance become active through release, flow, mediation, amplification, and throughput.
 
 `Reservoir → Release → Flow → Mediation` is one mobilization model, not the whole theory.
+
+## 2A. Recognition and coordination
+Evidence can become standing or access, and distributed capability can be matched into viable collective action.
+
+Recognition and coordination can create both capability and new gatekeeping power, so they must be analyzed alongside contestability, portability, privacy, and exit.
+
+See [Recognition & Coordination](Recognition-and-Coordination-Power).
 
 ## 3. Composition and generated puissance
 Distinct capabilities combine into higher-order capability that existed nowhere individually.

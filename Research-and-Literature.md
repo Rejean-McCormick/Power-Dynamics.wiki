@@ -6,7 +6,7 @@ The external literature is a **constraint and comparison layer**, not a substitu
 
 ## Academic Lineage
 
-The v6.2 wiki now includes a structured [Academic Lineage](Academic-Lineage) that maps established academic findings and problem formulations to Power Dynamics concepts and selected kOA mechanisms.
+The v6.4 wiki includes a structured [Academic Lineage](Academic-Lineage) that maps established academic findings and problem formulations to Power Dynamics concepts and selected kOA mechanisms.
 
 Each connection is documented using four questions:
 
