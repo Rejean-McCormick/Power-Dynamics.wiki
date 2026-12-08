@@ -28,6 +28,8 @@
 - [Component Power Matrix](Component-Power-Matrix)
 - [Why kOA Is Not Just Software](Why-kOA-Is-Not-Just-Software)
 
+- [Gather to Liberate & Polycentric Trust](Polycentric-Trust-and-Gather-to-Liberate)
+
 **Routing & Constitution**
 - [Power Routing & Sharing](Power-Routing-and-Sharing)
 - [Ethical Fiction & Self-Binding](Ethical-Fiction-as-Self-Binding)

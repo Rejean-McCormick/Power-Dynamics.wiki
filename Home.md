@@ -209,3 +209,8 @@ See the [Glossary](Glossary).
 ---
 
 [Getting Started](Getting-Started) →
+
+
+## v6.5 — Gather to Liberate and Polycentric Trust
+
+New conceptual extension: scoped, reciprocal institutional attestations; non-transitive recognition policies; independent forks; and claim-level media provenance. [Read the overview](Polycentric-Trust-and-Gather-to-Liberate).
